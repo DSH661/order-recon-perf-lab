@@ -1,0 +1,18 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\variants\lazy_ignore_refunds --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_5hu7kkbt.json
+exit_code=0 elapsed_ms=10888.038
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 11, "passed": 38, "skipped": 0, "total": 49}
+NOT_PASS fail golden:summary_2026_q1
+NOT_PASS fail golden:summary_2025_jun
+NOT_PASS fail golden:summary_2026_q4
+NOT_PASS fail golden:top_2026_q1_limit20
+NOT_PASS fail golden:top_2025_trimestre_limit5
+NOT_PASS fail golden:top_2026_dec_limit100
+NOT_PASS fail golden:monthly_2026_03
+NOT_PASS fail golden:monthly_2025_12
+NOT_PASS fail freshness:orders-summary
+NOT_PASS fail freshness:monthly-export
+NOT_PASS fail freshness:top-customers
+
+--- stderr ---

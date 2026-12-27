@@ -1,0 +1,8 @@
+.venv
+.venv-native
+.native
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.git

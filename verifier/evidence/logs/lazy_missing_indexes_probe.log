@@ -1,0 +1,11 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\variants\lazy_missing_indexes --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_ibv59n_y.json
+exit_code=0 elapsed_ms=14767.802
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 4, "passed": 45, "skipped": 0, "total": 49}
+NOT_PASS fail explain:orders-summary
+NOT_PASS fail explain:top-customers
+NOT_PASS fail explain:margin-by-category
+NOT_PASS fail explain:monthly-export
+
+--- stderr ---

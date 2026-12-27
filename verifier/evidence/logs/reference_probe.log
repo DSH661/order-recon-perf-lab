@@ -1,0 +1,7 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\reference --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_3ge_x9oj.json
+exit_code=0 elapsed_ms=11278.927
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 0, "passed": 49, "skipped": 0, "total": 49}
+
+--- stderr ---

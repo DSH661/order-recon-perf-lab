@@ -1,0 +1,10 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe manage.py migrate --noinput
+exit_code=0 elapsed_ms=1096.895
+
+--- stdout ---
+Operations to perform:
+  Apply all migrations: ledger
+Running migrations:
+  Applying ledger.0001_initial... OK
+
+--- stderr ---

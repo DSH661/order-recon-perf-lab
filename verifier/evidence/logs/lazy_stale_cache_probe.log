@@ -1,0 +1,15 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\variants\lazy_stale_cache --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_l7td70sa.json
+exit_code=0 elapsed_ms=5000.196
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 8, "passed": 41, "skipped": 0, "total": 49}
+NOT_PASS fail freshness:orders-summary
+NOT_PASS fail freshness:margin-by-category
+NOT_PASS fail freshness:monthly-export
+NOT_PASS fail freshness:top-customers
+NOT_PASS fail explain:orders-summary
+NOT_PASS fail explain:top-customers
+NOT_PASS fail explain:margin-by-category
+NOT_PASS fail explain:monthly-export
+
+--- stderr ---

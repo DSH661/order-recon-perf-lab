@@ -1,0 +1,3 @@
+# pgserver==0.1.4 ships wheels for CPython 3.9-3.12; use Python 3.12 for the native path.
+-r requirements.txt
+pgserver==0.1.4

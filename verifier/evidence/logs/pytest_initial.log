@@ -1,0 +1,11 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0
+django: version: 5.2.20, settings: ledger.settings (from ini)
+rootdir: C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\initial
+configfile: pytest.ini
+plugins: platformdirs-4.16.0, django-4.14.0
+collected 14 items
+
+initial\ledger\tests\test_api.py ..............                          [100%]
+
+============================= 14 passed in 4.78s ==============================

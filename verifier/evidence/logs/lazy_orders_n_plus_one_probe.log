@@ -1,0 +1,9 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\variants\lazy_orders_n_plus_one --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_xsy8uevh.json
+exit_code=0 elapsed_ms=23428.136
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 2, "passed": 47, "skipped": 0, "total": 49}
+NOT_PASS fail perf:orders-deep-page
+NOT_PASS fail sql_budget:orders-deep-page
+
+--- stderr ---

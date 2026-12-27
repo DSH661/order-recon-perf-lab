@@ -1,0 +1,233 @@
+{
+  "label": "alternative",
+  "generated_at_utc": "2026-12-27T07:23:53.771640+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "django": "5.2.20",
+    "psycopg": "3.2.13",
+    "postgresql": "PostgreSQL 16.2 on x86_64-pc-mingw64, compiled by gcc.exe (x86_64-posix-seh-rev2, Built by MinGW-W64 project) 12.2.0, 64-bit",
+    "database": "order_recon_alt",
+    "warmup": 5,
+    "samples": 20
+  },
+  "endpoints": {
+    "orders-summary": {
+      "method": "GET",
+      "url": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 20
+      },
+      "samples": 20,
+      "min_ms": 3.889,
+      "median_ms": 4.259,
+      "p95_ms": 4.692,
+      "max_ms": 4.76,
+      "sql_count_min": 3,
+      "sql_count_max": 3,
+      "response_bytes": 1182,
+      "raw_samples_ms": [
+        4.76,
+        4.355,
+        3.936,
+        4.387,
+        4.532,
+        4.43,
+        4.182,
+        4.654,
+        3.981,
+        3.889,
+        4.109,
+        4.248,
+        4.205,
+        3.954,
+        4.607,
+        4.087,
+        4.457,
+        4.27,
+        4.692,
+        3.946
+      ]
+    },
+    "top-customers": {
+      "method": "GET",
+      "url": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 20
+      },
+      "samples": 20,
+      "min_ms": 25.0,
+      "median_ms": 27.303,
+      "p95_ms": 30.396,
+      "max_ms": 47.202,
+      "sql_count_min": 1,
+      "sql_count_max": 1,
+      "response_bytes": 3519,
+      "raw_samples_ms": [
+        25.715,
+        25.949,
+        25.0,
+        26.206,
+        30.396,
+        27.241,
+        27.106,
+        27.366,
+        25.399,
+        27.79,
+        27.128,
+        26.798,
+        25.672,
+        28.364,
+        28.316,
+        28.406,
+        28.911,
+        28.777,
+        28.411,
+        47.202
+      ]
+    },
+    "margin-by-category": {
+      "method": "GET",
+      "url": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 20
+      },
+      "samples": 20,
+      "min_ms": 3.821,
+      "median_ms": 4.293,
+      "p95_ms": 5.199,
+      "max_ms": 5.548,
+      "sql_count_min": 2,
+      "sql_count_max": 2,
+      "response_bytes": 4138,
+      "raw_samples_ms": [
+        4.42,
+        4.36,
+        3.9,
+        4.294,
+        4.25,
+        4.188,
+        4.265,
+        4.292,
+        4.451,
+        4.142,
+        3.821,
+        4.193,
+        5.199,
+        5.016,
+        4.2,
+        5.548,
+        5.05,
+        3.909,
+        4.697,
+        4.858
+      ]
+    },
+    "monthly-export": {
+      "method": "GET",
+      "url": "/api/reports/monthly-export/?year=2026&month=3",
+      "status_counts": {
+        "200": 20
+      },
+      "samples": 20,
+      "min_ms": 1.055,
+      "median_ms": 1.355,
+      "p95_ms": 1.858,
+      "max_ms": 1.989,
+      "sql_count_min": 1,
+      "sql_count_max": 1,
+      "response_bytes": 4672,
+      "raw_samples_ms": [
+        1.5,
+        1.649,
+        1.275,
+        1.989,
+        1.703,
+        1.229,
+        1.46,
+        1.506,
+        1.294,
+        1.075,
+        1.207,
+        1.847,
+        1.416,
+        1.055,
+        1.485,
+        1.227,
+        1.154,
+        1.119,
+        1.858,
+        1.19
+      ]
+    },
+    "orders-deep-page": {
+      "method": "GET",
+      "url": "/api/orders/?page=200&page_size=100",
+      "status_counts": {
+        "200": 20
+      },
+      "samples": 20,
+      "min_ms": 57.773,
+      "median_ms": 67.008,
+      "p95_ms": 120.732,
+      "max_ms": 122.632,
+      "sql_count_min": 5,
+      "sql_count_max": 5,
+      "response_bytes": 83600,
+      "raw_samples_ms": [
+        57.773,
+        107.86,
+        60.496,
+        59.371,
+        66.164,
+        65.684,
+        72.258,
+        67.151,
+        67.58,
+        120.732,
+        63.566,
+        65.26,
+        63.148,
+        87.785,
+        64.993,
+        66.866,
+        67.886,
+        122.632,
+        74.432,
+        74.199
+      ]
+    },
+    "refresh": {
+      "method": "POST",
+      "url": "/api/reports/refresh/",
+      "runs": [
+        1046.446,
+        1021.864,
+        876.248
+      ],
+      "median_ms": 1021.864,
+      "max_ms": 1046.446,
+      "sql_counts": [
+        4,
+        4,
+        4
+      ],
+      "statuses": [
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "concurrency": {
+    "threads": 8,
+    "requests_per_thread": 20,
+    "total_requests": 160,
+    "status_200": 160,
+    "errors": [],
+    "p50_ms": 29.531,
+    "p95_ms": 111.469,
+    "max_ms": 469.594,
+    "wall_ms": 1153.638
+  }
+}

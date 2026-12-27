@@ -1,0 +1,15 @@
+{
+  "label": "initial",
+  "endpoint": "POST /api/reports/refresh/",
+  "status": 200,
+  "elapsed_ms": 34827.65,
+  "sql_count": 74002,
+  "header": "74002",
+  "body": {
+    "customer_count": 8000,
+    "order_count": 50000,
+    "gross_spend": "52518409.76",
+    "refund_total": "4761436.23",
+    "net_spend": "47756973.53"
+  }
+}

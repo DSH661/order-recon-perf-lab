@@ -1,0 +1,7 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe manage.py seed_data --seed 20260317
+exit_code=0 elapsed_ms=6379.312
+
+--- stdout ---
+SEED_SUMMARY={"categories": 24, "customers": 8000, "order_items": 150000, "orders": 50000, "payments": 60000, "products": 240, "refunds": 12000, "seed": 20260317}
+
+--- stderr ---

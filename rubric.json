@@ -1,0 +1,210 @@
+{
+  "schema_version": "order-recon-rubric-v1",
+  "task": "订单对账报表 API 性能优化（Django 5.2 + DRF + psycopg 3 + PostgreSQL 16）",
+  "total_weight": 1.0,
+  "criteria": [
+    {
+      "id": "criterion_1_completeness",
+      "weight": 0.2,
+      "buyer_criterion": "任务说明、初始 workspace、参考解、verifier 齐全",
+      "required_artifacts": [
+        "TASK.md",
+        "initial/",
+        "reference/",
+        "alternative/",
+        "verifier/run_verifier.py",
+        "verifier/probe_checks.py",
+        "verifier/goldens/goldens.json",
+        "docs/baseline.md",
+        "docs/repro.md",
+        "docs/acceptance-mapping.md",
+        "MANIFEST.sha256"
+      ],
+      "checks": [
+        "tools/check_package.py 返回 PACKAGE_CHECK=PASS",
+        "verifier/goldens/goldens.json 含 12 组规范化 body 与 body_sha256",
+        "reference 与 alternative 均可在空库 migrate + seed_data 并运行",
+        "verifier 49 项检查覆盖功能、回归、性能、SQL、EXPLAIN、并发、刷新与新鲜度"
+      ],
+      "evidence": [
+        "README.md",
+        "TASK.md",
+        "verifier/evidence/logs/*.log"
+      ],
+      "scoring": {
+        "pass": "全部 required_artifacts 存在且 manifest 校验通过，verifier 49 项检查可完整执行",
+        "partial": "主体存在但缺少 docs/alternative/部分证据",
+        "fail": "缺少初始工作区、参考解或 verifier 任一核心交付"
+      }
+    },
+    {
+      "id": "criterion_2_reproducible_environment",
+      "weight": 0.2,
+      "buyer_criterion": "环境能独立启动并稳定复现",
+      "required_artifacts": [
+        "requirements.txt",
+        "requirements-native.txt",
+        "Dockerfile",
+        "docker-compose.yml",
+        "Makefile",
+        "scripts/setup_native.ps1",
+        "scripts/setup_native.sh",
+        "scripts/native_pg.py",
+        "scripts/run_verifier.ps1",
+        "scripts/run_verifier.sh"
+      ],
+      "checks": [
+        "固定种子 20260317 的 seed_data 在空库稳定产出 8000/24/240/50000/150000/60000/12000 行",
+        "verifier 每次新建隔离 PostgreSQL 数据库，结束后删除",
+        "Docker Compose 提供 postgres:16 + 应用健康检查与默认启动命令",
+        "原生路径在当前 Windows 11 + PostgreSQL 16.2 实际跑通 migrate/seed/verifier"
+      ],
+      "evidence": [
+        "verifier/evidence/logs/*_migrate.log",
+        "verifier/evidence/logs/*_seed.log",
+        "verifier/evidence/verify_reference.json",
+        "docs/repro.md"
+      ],
+      "local_boundary": "作者本机没有 Docker，Dockerfile/docker-compose.yml 未在本机实际构建运行；本机实测证据来自原生 PostgreSQL 16.2 + pgserver。",
+      "scoring": {
+        "pass": "Docker 或原生任一方式可独立启动，空库迁移/种子/验证稳定复现",
+        "partial": "提供配置但需要人工调整或未实测 Docker",
+        "fail": "无法独立启动或种子不可复现"
+      }
+    },
+    {
+      "id": "criterion_3_verifier_independent",
+      "weight": 0.2,
+      "buyer_criterion": "verifier 独立设计复核，覆盖功能、回归、正确性，适用时含性能",
+      "required_artifacts": [
+        "verifier/run_verifier.py",
+        "verifier/probe_checks.py",
+        "verifier/query_probe.py",
+        "verifier/refresh_call.py",
+        "verifier/goldens/goldens.json"
+      ],
+      "checks": [
+        "12 项 golden 逐字节 SHA-256（functional.golden）",
+        "7 项参数校验回归（functional.validation）",
+        "健康/表结构/响应头/金额格式/订单筛选/刷新契约/刷新幂等（7 项 functional.contract）",
+        "4 项报表新鲜度 + 清理（5 项 functional.freshness）",
+        "4 项报表 EXPLAIN 核心事实表无 Seq Scan（performance.explain）",
+        "6 项延迟 + 6 项 SQL 预算（performance.latency / performance.sql_budget）",
+        "8 线程 × 20 请求并发检查（performance.concurrency）"
+      ],
+      "evidence": [
+        "verifier/evidence/verify_reference.json",
+        "verifier/evidence/verify_alternative.json",
+        "verifier/evidence/verify_initial.json"
+      ],
+      "local_boundary": "EXPLAIN 门禁只针对 4 个报表接口的 4 张核心事实表（ledger_order/ledger_orderitem/ledger_payment/ledger_refund）；小维表、orders 列表无条件 COUNT(*) 与刷新接口不做 EXPLAIN 门禁，仅受延迟/SQL 预算约束。",
+      "scoring": {
+        "pass": "verifier 可在隔离库独立运行，49 项检查全部有明确判定逻辑与原始证据",
+        "partial": "仅覆盖功能或仅覆盖性能之一",
+        "fail": "依赖提交方测试或无法独立判定"
+      }
+    },
+    {
+      "id": "criterion_4_discrimination",
+      "weight": 0.25,
+      "buyer_criterion": "不完整实现与规避测试不通过，不同正确实现均通过",
+      "required_artifacts": [
+        "alternative/",
+        "variants/lazy_ignore_refunds/",
+        "variants/lazy_missing_indexes/",
+        "variants/lazy_orders_n_plus_one/",
+        "variants/lazy_slow_refresh/",
+        "variants/lazy_wrong_margin/",
+        "variants/lazy_stale_cache/",
+        "verifier/check_discrimination.py",
+        "verifier/evidence/discrimination_report.json"
+      ],
+      "checks": [
+        "reference: 49/49 通过",
+        "alternative（原始 SQL + 物化视图）: 49/49 通过",
+        "initial: 仅功能项通过，性能/SQL/EXPLAIN/刷新/新鲜度失败",
+        "lazy_ignore_refunds: 被 goldens 与新鲜度拒绝",
+        "lazy_missing_indexes: 被 4 项 EXPLAIN 拒绝",
+        "lazy_orders_n_plus_one: 被深分页延迟与 SQL 预算拒绝",
+        "lazy_slow_refresh: 被刷新契约/幂等/性能/SQL 拒绝",
+        "lazy_wrong_margin: 被 2 项 margin goldens 拒绝",
+        "lazy_stale_cache: 被 4 项新鲜度拒绝"
+      ],
+      "evidence": [
+        "verifier/evidence/discrimination_report.json",
+        "verifier/evidence/verify_lazy_*.json",
+        "variants/"
+      ],
+      "scoring": {
+        "pass": "discrimination_report.json 中 all_expectations_met=true，2 个正确实现全过，7 个反例全部按预期失败",
+        "partial": "仅一个正确实现通过或部分反例未被抓住",
+        "fail": "偷懒实现可通过或不同正确实现被误杀"
+      }
+    },
+    {
+      "id": "criterion_5_provenance",
+      "weight": 0.15,
+      "buyer_criterion": "附来源与授权说明",
+      "required_artifacts": [
+        "LICENSE",
+        "SOURCES.md",
+        "THIRD-PARTY.md",
+        "UNIQUENESS.md"
+      ],
+      "checks": [
+        "LICENSE 为 MIT 且与 README 声明一致",
+        "SOURCES.md 说明合成数据来源、原创范围与参考文档",
+        "THIRD-PARTY.md 列出直接依赖版本、许可证与用途",
+        "UNIQUENESS.md 说明题目、数据、判分设计与公开题目的差异",
+        "全包扫描无 cph_* 密钥、无私钥、无 .env/缓存/数据库文件"
+      ],
+      "evidence": [
+        "LICENSE",
+        "SOURCES.md",
+        "THIRD-PARTY.md",
+        "UNIQUENESS.md",
+        "tools/check_package.py 输出"
+      ],
+      "scoring": {
+        "pass": "四份文档齐全且 check_package 无敏感信息/缺件/哈希错误",
+        "partial": "缺少部分说明或依赖许可证未列全",
+        "fail": "无授权说明或包含密钥/私有数据"
+      }
+    }
+  ],
+  "verifier_checks": {
+    "total": 49,
+    "categories": {
+      "functional.golden": 12,
+      "environment": 1,
+      "functional.contract": 7,
+      "functional.validation": 7,
+      "functional.freshness": 5,
+      "performance.explain": 4,
+      "performance.latency": 6,
+      "performance.sql_budget": 6,
+      "performance.concurrency": 1
+    },
+    "thresholds": {
+      "orders-summary": {"p95_ms": 500, "sql": 6},
+      "top-customers": {"p95_ms": 600, "sql": 4},
+      "margin-by-category": {"p95_ms": 600, "sql": 6},
+      "monthly-export": {"p95_ms": 300, "sql": 4},
+      "orders-page-200-size-100": {"p95_ms": 350, "sql": 8},
+      "refresh": {"max_ms": 3000, "sql": 6, "hard_timeout_s": 5},
+      "concurrency": {"threads": 8, "requests_per_thread": 20, "total": 160, "errors": 0, "p95_ms": 1000}
+    },
+    "passing_rule": "全部 49 项检查 status=pass（无 fail；依赖前置失败的 concurrency 可 skipped 但整体仍因其它 fail 不通过）"
+  },
+  "discrimination_matrix": {
+    "reference": {"expected": "pass", "observed": "49/49 pass"},
+    "alternative": {"expected": "pass", "observed": "49/49 pass"},
+    "initial": {"expected": "fail", "observed": "25 pass / 23 fail / 1 skipped"},
+    "lazy_ignore_refunds": {"expected": "fail", "observed": "38 pass / 11 fail"},
+    "lazy_missing_indexes": {"expected": "fail", "observed": "45 pass / 4 fail (EXPLAIN)"},
+    "lazy_orders_n_plus_one": {"expected": "fail", "observed": "47 pass / 2 fail (deep page)"},
+    "lazy_slow_refresh": {"expected": "fail", "observed": "40 pass / 9 fail (refresh/freshness)"},
+    "lazy_wrong_margin": {"expected": "fail", "observed": "47 pass / 2 fail (margin goldens)"},
+    "lazy_stale_cache": {"expected": "fail", "observed": "41 pass / 8 fail (freshness/explain)"}
+  }
+}

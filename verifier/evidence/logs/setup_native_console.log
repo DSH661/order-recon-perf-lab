@@ -1,0 +1,40 @@
+[1/5] Creating .venv-native with C:\Users\17893\AppData\Local\Programs\Python\Python312\python.exe
+[2/5] Installing Python dependencies (Django, DRF, psycopg, pgserver)
+Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Requirement already satisfied: pip in .\.venv-native\Lib\site-packages (26.3.1)
+Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Requirement already satisfied: Django==5.2.20 in .\.venv-native\Lib\site-packages (from -r requirements.txt (line 1)) (5.2.20)
+Requirement already satisfied: djangorestframework==3.16.1 in .\.venv-native\Lib\site-packages (from -r requirements.txt (line 2)) (3.16.1)
+Requirement already satisfied: psycopg==3.2.13 in .\.venv-native\Lib\site-packages (from psycopg[binary]==3.2.13->-r requirements.txt (line 3)) (3.2.13)
+Requirement already satisfied: pytest==8.4.2 in .\.venv-native\Lib\site-packages (from -r requirements.txt (line 4)) (8.4.2)
+Requirement already satisfied: pytest-django==4.14.0 in .\.venv-native\Lib\site-packages (from -r requirements.txt (line 5)) (4.14.0)
+Requirement already satisfied: waitress==3.0.2 in .\.venv-native\Lib\site-packages (from -r requirements.txt (line 6)) (3.0.2)
+Requirement already satisfied: asgiref>=3.8.1 in .\.venv-native\Lib\site-packages (from Django==5.2.20->-r requirements.txt (line 1)) (3.14.0)
+Requirement already satisfied: sqlparse>=0.3.1 in .\.venv-native\Lib\site-packages (from Django==5.2.20->-r requirements.txt (line 1)) (0.6.1)
+Requirement already satisfied: tzdata in .\.venv-native\Lib\site-packages (from Django==5.2.20->-r requirements.txt (line 1)) (2026.6)
+Requirement already satisfied: typing-extensions>=4.6 in .\.venv-native\Lib\site-packages (from psycopg==3.2.13->psycopg[binary]==3.2.13->-r requirements.txt (line 3)) (4.16.0)
+Requirement already satisfied: colorama>=0.4 in .\.venv-native\Lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (0.4.6)
+Requirement already satisfied: iniconfig>=1 in .\.venv-native\Lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.3.1)
+Requirement already satisfied: packaging>=20 in .\.venv-native\Lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in .\.venv-native\Lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in .\.venv-native\Lib\site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.21.1)
+Requirement already satisfied: psycopg-binary==3.2.13 in .\.venv-native\Lib\site-packages (from psycopg[binary]==3.2.13->-r requirements.txt (line 3)) (3.2.13)
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Requirement already satisfied: pgserver==0.1.4 in .\.venv-native\Lib\site-packages (0.1.4)
+Requirement already satisfied: fasteners>=0.19 in .\.venv-native\Lib\site-packages (from pgserver==0.1.4) (0.20)
+Requirement already satisfied: platformdirs>=4.0.0 in .\.venv-native\Lib\site-packages (from pgserver==0.1.4) (4.16.0)
+Requirement already satisfied: psutil>=5.9.0 in .\.venv-native\Lib\site-packages (from pgserver==0.1.4) (7.2.2)
+[3/5] Starting native PostgreSQL 16 via pgserver
+postgresql://postgres:@127.0.0.1:63909/postgres
+[4/5] Creating database (if missing) and migrating initial workspace
+created database order_recon
+Operations to perform:
+  Apply all migrations: ledger
+Running migrations:
+  Applying ledger.0001_initial... OK
+[5/5] Seeding fixed dataset (seed=20260317)
+SEED_SUMMARY={"categories": 24, "customers": 8000, "order_items": 150000, "orders": 50000, "payments": 60000, "products": 240, "refunds": 12000, "seed": 20260317}
+
+ADMIN_DATABASE_URL=postgresql://postgres:@127.0.0.1:63909/postgres
+DATABASE_URL=postgresql://postgres:@127.0.0.1:63909/order_recon
+Run verification with: powershell -File scripts\run_verifier.ps1 -SolutionDir reference

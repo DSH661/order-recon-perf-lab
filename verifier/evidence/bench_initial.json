@@ -1,0 +1,117 @@
+{
+  "label": "initial",
+  "generated_at_utc": "2026-12-27T07:24:06.186185+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.12.10",
+    "django": "5.2.20",
+    "psycopg": "3.2.13",
+    "postgresql": "PostgreSQL 16.2 on x86_64-pc-mingw64, compiled by gcc.exe (x86_64-posix-seh-rev2, Built by MinGW-W64 project) 12.2.0, 64-bit",
+    "database": "order_recon",
+    "warmup": 1,
+    "samples": 3
+  },
+  "endpoints": {
+    "orders-summary": {
+      "method": "GET",
+      "url": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 3
+      },
+      "samples": 3,
+      "min_ms": 5827.107,
+      "median_ms": 5949.8,
+      "p95_ms": 6155.709,
+      "max_ms": 6155.709,
+      "sql_count_min": 12331,
+      "sql_count_max": 12331,
+      "response_bytes": 1182,
+      "raw_samples_ms": [
+        6155.709,
+        5827.107,
+        5949.8
+      ]
+    },
+    "top-customers": {
+      "method": "GET",
+      "url": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 3
+      },
+      "samples": 3,
+      "min_ms": 5860.227,
+      "median_ms": 5976.101,
+      "p95_ms": 6065.333,
+      "max_ms": 6065.333,
+      "sql_count_min": 12331,
+      "sql_count_max": 12331,
+      "response_bytes": 3519,
+      "raw_samples_ms": [
+        6065.333,
+        5860.227,
+        5976.101
+      ]
+    },
+    "margin-by-category": {
+      "method": "GET",
+      "url": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+      "status_counts": {
+        "200": 3
+      },
+      "samples": 3,
+      "min_ms": 2825.179,
+      "median_ms": 3098.386,
+      "p95_ms": 3170.628,
+      "max_ms": 3170.628,
+      "sql_count_min": 6168,
+      "sql_count_max": 6168,
+      "response_bytes": 4138,
+      "raw_samples_ms": [
+        3098.386,
+        3170.628,
+        2825.179
+      ]
+    },
+    "monthly-export": {
+      "method": "GET",
+      "url": "/api/reports/monthly-export/?year=2026&month=3",
+      "status_counts": {
+        "200": 3
+      },
+      "samples": 3,
+      "min_ms": 2007.695,
+      "median_ms": 2167.158,
+      "p95_ms": 2169.096,
+      "max_ms": 2169.096,
+      "sql_count_min": 4277,
+      "sql_count_max": 4277,
+      "response_bytes": 4672,
+      "raw_samples_ms": [
+        2169.096,
+        2167.158,
+        2007.695
+      ]
+    },
+    "orders-deep-page": {
+      "method": "GET",
+      "url": "/api/orders/?page=200&page_size=100",
+      "status_counts": {
+        "200": 3
+      },
+      "samples": 3,
+      "min_ms": 475.013,
+      "median_ms": 483.717,
+      "p95_ms": 492.958,
+      "max_ms": 492.958,
+      "sql_count_min": 1002,
+      "sql_count_max": 1002,
+      "response_bytes": 83600,
+      "raw_samples_ms": [
+        483.717,
+        475.013,
+        492.958
+      ]
+    }
+  },
+  "concurrency": null
+}

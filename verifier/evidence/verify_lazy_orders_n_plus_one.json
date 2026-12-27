@@ -1,0 +1,1494 @@
+{
+  "verifier": "order-recon-perf-lab verifier orchestrator v1.0",
+  "solution_dir": "C:\\Users\\17893\\Doubao\\chats\\2026-12-27\\new-chat-36\\order-recon-perf-lab\\variants\\lazy_orders_n_plus_one",
+  "solution_name": "lazy_orders_n_plus_one",
+  "started_at_utc": "2026-12-27T07:39:15.054722+00:00",
+  "database": {
+    "name": "verify_lazy_orders_n_plus_one_39fb7137",
+    "created": true,
+    "dropped": true
+  },
+  "seed": 20260317,
+  "steps": {
+    "migrate": {
+      "returncode": 0,
+      "elapsed_ms": 959.977,
+      "timeout": false,
+      "stdout_tail": "Operations to perform:\n  Apply all migrations: ledger\nRunning migrations:\n  Applying ledger.0001_initial... OK\n  Applying ledger.0002_order_led_order_created_status_idx_and_more... OK\n",
+      "stderr_tail": ""
+    },
+    "seed": {
+      "returncode": 0,
+      "elapsed_ms": 7441.756,
+      "timeout": false,
+      "seed_summary": {
+        "categories": 24,
+        "customers": 8000,
+        "order_items": 150000,
+        "orders": 50000,
+        "payments": 60000,
+        "products": 240,
+        "refunds": 12000,
+        "seed": 20260317
+      },
+      "seed_summary_matches_expected": true,
+      "stdout_tail": "SEED_SUMMARY={\"categories\": 24, \"customers\": 8000, \"order_items\": 150000, \"orders\": 50000, \"payments\": 60000, \"products\": 240, \"refunds\": 12000, \"seed\": 20260317}\n",
+      "stderr_tail": ""
+    },
+    "probe": {
+      "returncode": 0,
+      "elapsed_ms": 23428.136,
+      "timeout": false,
+      "stdout_tail": "PROBE_SUMMARY {\"failed\": 2, \"passed\": 47, \"skipped\": 0, \"total\": 49}\nNOT_PASS fail perf:orders-deep-page\nNOT_PASS fail sql_budget:orders-deep-page\n",
+      "stderr_tail": ""
+    }
+  },
+  "probe": {
+    "verifier": "order-recon-perf-lab verifier v1.0",
+    "environment": {
+      "generated_at_utc": "2026-12-27T07:39:47.134766+00:00",
+      "platform": "Windows-11-10.0.26100-SP0",
+      "python": "3.12.10",
+      "django": "5.2.20",
+      "psycopg": "3.2.13",
+      "postgresql": "PostgreSQL 16.2 on x86_64-pc-mingw64, compiled by gcc.exe (x86_64-posix-seh-rev2, Built by MinGW-W64 project) 12.2.0, 64-bit",
+      "database": "verify_lazy_orders_n_plus_one_39fb7137",
+      "database_user": "postgres",
+      "solution_dir": "C:\\Users\\17893\\Doubao\\chats\\2026-12-27\\new-chat-36\\order-recon-perf-lab\\variants\\lazy_orders_n_plus_one",
+      "solution_name": "lazy_orders_n_plus_one",
+      "goldens_file": "C:\\Users\\17893\\Doubao\\chats\\2026-12-27\\new-chat-36\\order-recon-perf-lab\\verifier\\goldens\\goldens.json",
+      "goldens_requests": 12
+    },
+    "summary": {
+      "total": 49,
+      "passed": 47,
+      "failed": 2,
+      "skipped": 0
+    },
+    "checks": [
+      {
+        "id": "golden:summary_2026_q1",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+          "status": 200,
+          "elapsed_ms": 241.202,
+          "sql_count": 3,
+          "expected_sha256": "a3826eb5d62fa7d487e14fb0c4a9feeab480adbb192ce2f31e5b781fdf3ad27c",
+          "actual_sha256": "a3826eb5d62fa7d487e14fb0c4a9feeab480adbb192ce2f31e5b781fdf3ad27c"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:summary_2025_jun",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/orders-summary/?date_from=2025-06-01&date_to=2025-06-30",
+          "status": 200,
+          "elapsed_ms": 11.789,
+          "sql_count": 3,
+          "expected_sha256": "ecc97d4c2d1c8e9e5010c2dc8ad8db9fd76c766fda51acab9fa37ac9c3e9e25e",
+          "actual_sha256": "ecc97d4c2d1c8e9e5010c2dc8ad8db9fd76c766fda51acab9fa37ac9c3e9e25e"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:summary_2026_q4",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/orders-summary/?date_from=2026-10-01&date_to=2026-12-31",
+          "status": 200,
+          "elapsed_ms": 23.294,
+          "sql_count": 3,
+          "expected_sha256": "a65b6c3944226bebe99be2c585126995fc8e57646de72393d7ad11ee8f893be7",
+          "actual_sha256": "a65b6c3944226bebe99be2c585126995fc8e57646de72393d7ad11ee8f893be7"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:top_2026_q1_limit20",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+          "status": 200,
+          "elapsed_ms": 49.727,
+          "sql_count": 1,
+          "expected_sha256": "be1fba51eb8a0979bcd036f3f9e493408a965a66f8b9bc732a05ecef96f09518",
+          "actual_sha256": "be1fba51eb8a0979bcd036f3f9e493408a965a66f8b9bc732a05ecef96f09518"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:top_2025_trimestre_limit5",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/top-customers/?limit=5&date_from=2025-05-01&date_to=2025-07-31",
+          "status": 200,
+          "elapsed_ms": 48.485,
+          "sql_count": 1,
+          "expected_sha256": "a86e3ed03ee9f46170db386c558493a6e533e32603a052807ac93de936c90508",
+          "actual_sha256": "a86e3ed03ee9f46170db386c558493a6e533e32603a052807ac93de936c90508"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:top_2026_dec_limit100",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/top-customers/?limit=100&date_from=2026-12-01&date_to=2026-12-31",
+          "status": 200,
+          "elapsed_ms": 18.145,
+          "sql_count": 1,
+          "expected_sha256": "07f7a6150646fd1127784d7ebd40cbb33ebb5494ba2cbd2c0b1b9550639f9b11",
+          "actual_sha256": "07f7a6150646fd1127784d7ebd40cbb33ebb5494ba2cbd2c0b1b9550639f9b11"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:margin_2026_q1",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+          "status": 200,
+          "elapsed_ms": 68.259,
+          "sql_count": 3,
+          "expected_sha256": "d01ef4ca1b0a43b0cd669f20e023084754d591a9aa09283df2c10d8679ae3436",
+          "actual_sha256": "d01ef4ca1b0a43b0cd669f20e023084754d591a9aa09283df2c10d8679ae3436"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:margin_2025_nov",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/margin-by-category/?date_from=2025-11-01&date_to=2025-11-30",
+          "status": 200,
+          "elapsed_ms": 20.543,
+          "sql_count": 3,
+          "expected_sha256": "c33d57048084c5ef460e5081299efef583db60e3f85090726870122049a09c0b",
+          "actual_sha256": "c33d57048084c5ef460e5081299efef583db60e3f85090726870122049a09c0b"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:monthly_2026_03",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/monthly-export/?year=2026&month=3",
+          "status": 200,
+          "elapsed_ms": 8.814,
+          "sql_count": 1,
+          "expected_sha256": "e42eb2b6912489a067dd3e0301d27df94425f7b84a2efe4ec5c617f932f15af7",
+          "actual_sha256": "e42eb2b6912489a067dd3e0301d27df94425f7b84a2efe4ec5c617f932f15af7"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:monthly_2025_12",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/reports/monthly-export/?year=2025&month=12",
+          "status": 200,
+          "elapsed_ms": 7.871,
+          "sql_count": 1,
+          "expected_sha256": "9373d2cda55b6189170f570b2827b0873530d46ec5cf2362bd350c6bc1742209",
+          "actual_sha256": "9373d2cda55b6189170f570b2827b0873530d46ec5cf2362bd350c6bc1742209"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:orders_page1",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/orders/?page=1&page_size=25",
+          "status": 200,
+          "elapsed_ms": 166.682,
+          "sql_count": 252,
+          "expected_sha256": "7cb3c9bd200fb0a5da4d78a13501bc5eed8d5ae8617ab5a66d4d9162225faf68",
+          "actual_sha256": "7cb3c9bd200fb0a5da4d78a13501bc5eed8d5ae8617ab5a66d4d9162225faf68"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "golden:orders_page200",
+        "category": "functional.golden",
+        "status": "pass",
+        "details": {
+          "method": "GET",
+          "path": "/api/orders/?page=200&page_size=25",
+          "status": 200,
+          "elapsed_ms": 154.82,
+          "sql_count": 252,
+          "expected_sha256": "01324fd574d3b45b6e5b22363f3415a8df4e45076c8ca1d491833e8003ce1bd3",
+          "actual_sha256": "01324fd574d3b45b6e5b22363f3415a8df4e45076c8ca1d491833e8003ce1bd3"
+        },
+        "evidence": {}
+      },
+      {
+        "id": "dataset_shape",
+        "category": "environment",
+        "status": "pass",
+        "details": {
+          "expected": {
+            "customers": 8000,
+            "categories": 24,
+            "products": 240,
+            "orders": 50000,
+            "order_items": 150000,
+            "payments": 60000,
+            "refunds": 12000
+          },
+          "actual": {
+            "customers": 8000,
+            "categories": 24,
+            "products": 240,
+            "orders": 50000,
+            "order_items": 150000,
+            "payments": 60000,
+            "refunds": 12000
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "health_contract",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "status": 200,
+          "body": {
+            "status": "ok",
+            "service": "order-recon-reports",
+            "schema_version": "1.0"
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "query_count_header",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "summary_2026_q1": {
+            "header": "3",
+            "actual_sql_count": 3,
+            "matches": true
+          },
+          "top_2026_q1_limit20": {
+            "header": "1",
+            "actual_sql_count": 1,
+            "matches": true
+          },
+          "margin_2026_q1": {
+            "header": "3",
+            "actual_sql_count": 3,
+            "matches": true
+          },
+          "monthly_2026_03": {
+            "header": "1",
+            "actual_sql_count": 1,
+            "matches": true
+          },
+          "orders_page1": {
+            "header": "252",
+            "actual_sql_count": 252,
+            "matches": true
+          },
+          "orders_page200": {
+            "header": "252",
+            "actual_sql_count": 252,
+            "matches": true
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "money_format",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "violations": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:summary_bad_date",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/reports/orders-summary/?date_from=2026-13-99&date_to=2026-03-31",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 1.424
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:summary_range_order",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/reports/orders-summary/?date_from=2026-04-01&date_to=2026-03-01",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.594
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:top_limit_bounds",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/reports/top-customers/?limit=0",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.4
+            },
+            {
+              "path": "/api/reports/top-customers/?limit=101",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.345
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:orders_page_bounds",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/orders/?page=0",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.503
+            },
+            {
+              "path": "/api/orders/?page_size=101",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.296
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:orders_status_invalid",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/orders/?status=bogus",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.532
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:monthly_bounds",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/reports/monthly-export/?year=1999&month=1",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.359
+            },
+            {
+              "path": "/api/reports/monthly-export/?year=2026&month=13",
+              "expected_status": 400,
+              "actual_status": 400,
+              "error": null,
+              "elapsed_ms": 0.288
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "validation:unknown_route",
+        "category": "functional.validation",
+        "status": "pass",
+        "details": {
+          "cases": [
+            {
+              "path": "/api/does-not-exist/",
+              "expected_status": 404,
+              "actual_status": 404,
+              "error": null,
+              "elapsed_ms": 1.365
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "orders_status_filter",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "status": 200,
+          "expected_paid_count": 29940,
+          "count": 29940,
+          "total_pages": 1198,
+          "rows": 25,
+          "sql_count": 252
+        },
+        "evidence": {}
+      },
+      {
+        "id": "refresh_contract",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "status": 200,
+          "error": null,
+          "elapsed_ms": 361.424,
+          "sql_count": 2,
+          "expected": {
+            "customer_count": 8000,
+            "order_count": 50000,
+            "gross_spend": "52518409.76",
+            "refund_total": "4761436.23",
+            "net_spend": "47756973.53"
+          },
+          "actual": {
+            "customer_count": 8000,
+            "order_count": 50000,
+            "gross_spend": "52518409.76",
+            "refund_total": "4761436.23",
+            "net_spend": "47756973.53"
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "refresh_idempotent",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "status": 200,
+          "error": null,
+          "elapsed_ms": 336.396,
+          "sql_count": 2,
+          "cll_rows": 8000,
+          "cll_actual": {
+            "customer_count": 8000,
+            "order_count": 50000,
+            "gross_spend": "52518409.76",
+            "refund_total": "4761436.23",
+            "net_spend": "47756973.53"
+          },
+          "expected": {
+            "customer_count": 8000,
+            "order_count": 50000,
+            "gross_spend": "52518409.76",
+            "refund_total": "4761436.23",
+            "net_spend": "47756973.53"
+          },
+          "idempotent": true
+        },
+        "evidence": {}
+      },
+      {
+        "id": "freshness:orders-summary",
+        "category": "functional.freshness",
+        "status": "pass",
+        "details": {
+          "ok": true,
+          "before_status": 200,
+          "after_status": 200,
+          "refresh_status": 200,
+          "subchecks": {
+            "order_count": true,
+            "gross": true,
+            "refund": true,
+            "net": true,
+            "average": true,
+            "paid_count": true,
+            "paid_gross": true,
+            "paid_refund": true,
+            "paid_net": true,
+            "central_count": true,
+            "central_gross": true,
+            "central_refund": true,
+            "central_net": true
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "freshness:margin-by-category",
+        "category": "functional.freshness",
+        "status": "pass",
+        "details": {
+          "ok": true,
+          "before_status": 200,
+          "after_status": 200,
+          "subchecks": {
+            "units_sold": true,
+            "order_count": true,
+            "gross": true,
+            "cogs": true,
+            "gross_margin": true,
+            "margin_pct": true
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "freshness:monthly-export",
+        "category": "functional.freshness",
+        "status": "pass",
+        "details": {
+          "ok": true,
+          "before_status": 200,
+          "after_status": 200,
+          "subchecks": {
+            "day_count": true,
+            "day_gross": true,
+            "day_refund": true,
+            "day_net": true,
+            "day_collected": true,
+            "total_count": true,
+            "total_gross": true,
+            "total_refund": true,
+            "total_collected": true
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "freshness:top-customers",
+        "category": "functional.freshness",
+        "status": "pass",
+        "details": {
+          "ok": true,
+          "before_status": 200,
+          "after_status": 200,
+          "subchecks": {
+            "present": true,
+            "region": true,
+            "segment": true,
+            "order_count": true,
+            "gross_spend": true,
+            "refund_total": true,
+            "net_spend": true,
+            "result_growth": true,
+            "sorted_desc": true
+          },
+          "before_results": 68,
+          "after_results": 69
+        },
+        "evidence": {}
+      },
+      {
+        "id": "freshness_cleanup",
+        "category": "functional.freshness",
+        "status": "pass",
+        "details": {
+          "refresh_status": 200,
+          "leftover_customer": 0,
+          "leftover_order": 0
+        },
+        "evidence": {}
+      },
+      {
+        "id": "explain:orders-summary",
+        "category": "performance.explain",
+        "status": "pass",
+        "details": {
+          "queries_explained": 3,
+          "fact_tables_checked": [
+            "ledger_order",
+            "ledger_orderitem",
+            "ledger_payment",
+            "ledger_refund"
+          ],
+          "fact_seq_scan_violations": [],
+          "skipped": false,
+          "reason": null,
+          "queries": [
+            {
+              "sql_head": "SELECT COUNT(\"__col1\"), SUM(\"__col2\"), SUM(\"refund_amount\") FROM (SELECT COALESCE((SELECT SUM(U0.\"amount\") AS \"total\" FROM \"ledger_refund\" U0 WHERE U0.\"order_id\" = (\"ledger_order\".",
+              "scans": [
+                "Index Only Scan:ledger_order",
+                "Index Only Scan:ledger_refund"
+              ],
+              "fact_seq_scans": []
+            },
+            {
+              "sql_head": "SELECT \"ledger_order\".\"status\" AS \"status\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELECT SUM(U0.\"amount\") AS \"to",
+              "scans": [
+                "Index Only Scan:ledger_order",
+                "Index Only Scan:ledger_refund"
+              ],
+              "fact_seq_scans": []
+            },
+            {
+              "sql_head": "SELECT \"ledger_customer\".\"region\" AS \"customer__region\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELECT SUM(U0.\"am",
+              "scans": [
+                "Index Only Scan:ledger_order",
+                "Index Only Scan:ledger_refund",
+                "Seq Scan:ledger_customer"
+              ],
+              "fact_seq_scans": []
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:orders-summary",
+        "category": "performance.latency",
+        "status": "pass",
+        "details": {
+          "url": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+          "samples": 20,
+          "min_ms": 17.067,
+          "median_ms": 21.582,
+          "p95_ms": 23.91,
+          "max_ms": 29.23,
+          "threshold_ms": 500.0,
+          "errors": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:orders-summary",
+        "category": "performance.sql_budget",
+        "status": "pass",
+        "details": {
+          "max_sql_count": 3,
+          "min_sql_count": 3,
+          "budget": 6
+        },
+        "evidence": {}
+      },
+      {
+        "id": "explain:top-customers",
+        "category": "performance.explain",
+        "status": "pass",
+        "details": {
+          "queries_explained": 1,
+          "fact_tables_checked": [
+            "ledger_order",
+            "ledger_orderitem",
+            "ledger_payment",
+            "ledger_refund"
+          ],
+          "fact_seq_scan_violations": [],
+          "skipped": false,
+          "reason": null,
+          "queries": [
+            {
+              "sql_head": "SELECT \"ledger_order\".\"customer_id\" AS \"customer_id\", \"ledger_customer\".\"name\" AS \"customer__name\", \"ledger_customer\".\"region\" AS \"customer__region\", \"ledger_customer\".\"segment\" AS",
+              "scans": [
+                "Index Only Scan:ledger_order",
+                "Index Only Scan:ledger_refund",
+                "Seq Scan:ledger_customer"
+              ],
+              "fact_seq_scans": []
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:top-customers",
+        "category": "performance.latency",
+        "status": "pass",
+        "details": {
+          "url": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+          "samples": 20,
+          "min_ms": 28.256,
+          "median_ms": 36.851,
+          "p95_ms": 39.844,
+          "max_ms": 40.267,
+          "threshold_ms": 600.0,
+          "errors": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:top-customers",
+        "category": "performance.sql_budget",
+        "status": "pass",
+        "details": {
+          "max_sql_count": 1,
+          "min_sql_count": 1,
+          "budget": 4
+        },
+        "evidence": {}
+      },
+      {
+        "id": "explain:margin-by-category",
+        "category": "performance.explain",
+        "status": "pass",
+        "details": {
+          "queries_explained": 3,
+          "fact_tables_checked": [
+            "ledger_order",
+            "ledger_orderitem",
+            "ledger_payment",
+            "ledger_refund"
+          ],
+          "fact_seq_scan_violations": [],
+          "skipped": false,
+          "reason": null,
+          "queries": [
+            {
+              "sql_head": "SELECT \"ledger_category\".\"id\" AS \"id\", \"ledger_category\".\"name\" AS \"name\" FROM \"ledger_category\" ORDER BY 1 ASC",
+              "scans": [
+                "Seq Scan:ledger_category"
+              ],
+              "fact_seq_scans": []
+            },
+            {
+              "sql_head": "SELECT \"ledger_order\".\"id\" AS \"id\" FROM \"ledger_order\" WHERE (\"ledger_order\".\"created_at\" >= %s AND \"ledger_order\".\"created_at\" < %s)",
+              "scans": [
+                "Index Only Scan:ledger_order"
+              ],
+              "fact_seq_scans": []
+            },
+            {
+              "sql_head": "SELECT \"ledger_product\".\"category_id\" AS \"product__category_id\", SUM(\"ledger_orderitem\".\"quantity\") AS \"units_sold\", COUNT(DISTINCT \"ledger_orderitem\".\"order_id\") AS \"order_count\",",
+              "scans": [
+                "Index Scan:ledger_orderitem",
+                "Seq Scan:ledger_product"
+              ],
+              "fact_seq_scans": []
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:margin-by-category",
+        "category": "performance.latency",
+        "status": "pass",
+        "details": {
+          "url": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+          "samples": 20,
+          "min_ms": 40.724,
+          "median_ms": 54.765,
+          "p95_ms": 78.205,
+          "max_ms": 80.013,
+          "threshold_ms": 600.0,
+          "errors": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:margin-by-category",
+        "category": "performance.sql_budget",
+        "status": "pass",
+        "details": {
+          "max_sql_count": 3,
+          "min_sql_count": 3,
+          "budget": 6
+        },
+        "evidence": {}
+      },
+      {
+        "id": "explain:monthly-export",
+        "category": "performance.explain",
+        "status": "pass",
+        "details": {
+          "queries_explained": 1,
+          "fact_tables_checked": [
+            "ledger_order",
+            "ledger_orderitem",
+            "ledger_payment",
+            "ledger_refund"
+          ],
+          "fact_seq_scan_violations": [],
+          "skipped": false,
+          "reason": null,
+          "queries": [
+            {
+              "sql_head": "SELECT (\"ledger_order\".\"created_at\" AT TIME ZONE %s)::date AS \"day\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELEC",
+              "scans": [
+                "Index Only Scan:ledger_order",
+                "Index Only Scan:ledger_payment",
+                "Index Only Scan:ledger_refund"
+              ],
+              "fact_seq_scans": []
+            }
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:monthly-export",
+        "category": "performance.latency",
+        "status": "pass",
+        "details": {
+          "url": "/api/reports/monthly-export/?year=2026&month=3",
+          "samples": 20,
+          "min_ms": 5.768,
+          "median_ms": 7.552,
+          "p95_ms": 8.212,
+          "max_ms": 9.548,
+          "threshold_ms": 300.0,
+          "errors": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:monthly-export",
+        "category": "performance.sql_budget",
+        "status": "pass",
+        "details": {
+          "max_sql_count": 1,
+          "min_sql_count": 1,
+          "budget": 4
+        },
+        "evidence": {}
+      },
+      {
+        "id": "query_count_header_perf",
+        "category": "functional.contract",
+        "status": "pass",
+        "details": {
+          "orders-summary": {
+            "header": "3",
+            "actual_sql_count": 3,
+            "matches": true
+          },
+          "top-customers": {
+            "header": "1",
+            "actual_sql_count": 1,
+            "matches": true
+          },
+          "margin-by-category": {
+            "header": "3",
+            "actual_sql_count": 3,
+            "matches": true
+          },
+          "monthly-export": {
+            "header": "1",
+            "actual_sql_count": 1,
+            "matches": true
+          }
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:orders-deep-page",
+        "category": "performance.latency",
+        "status": "fail",
+        "details": {
+          "url": "/api/orders/?page=200&page_size=100",
+          "samples": 20,
+          "min_ms": 425.043,
+          "median_ms": 467.918,
+          "p95_ms": 530.167,
+          "max_ms": 576.963,
+          "threshold_ms": 350.0,
+          "errors": []
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:orders-deep-page",
+        "category": "performance.sql_budget",
+        "status": "fail",
+        "details": {
+          "max_sql_count": 1002,
+          "min_sql_count": 1002,
+          "budget": 8
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:refresh",
+        "category": "performance.latency",
+        "status": "pass",
+        "details": {
+          "runs_ms": [
+            361.424,
+            336.396
+          ],
+          "max_ms": 361.424,
+          "threshold_ms": 3000.0,
+          "sql_counts": [
+            2,
+            2
+          ]
+        },
+        "evidence": {}
+      },
+      {
+        "id": "sql_budget:refresh",
+        "category": "performance.sql_budget",
+        "status": "pass",
+        "details": {
+          "sql_counts": [
+            2,
+            2
+          ],
+          "budget": 6
+        },
+        "evidence": {}
+      },
+      {
+        "id": "perf:concurrency",
+        "category": "performance.concurrency",
+        "status": "pass",
+        "details": {
+          "threads": 8,
+          "requests_per_thread": 20,
+          "total_requests": 160,
+          "completed": 160,
+          "status_counts": {
+            "200": 160
+          },
+          "errors": [],
+          "p50_ms": 113.489,
+          "p95_ms": 323.153,
+          "max_ms": 569.325,
+          "wall_ms": 2966.889,
+          "threshold_p95_ms": 1000.0,
+          "endpoints": [
+            "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+            "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+            "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+            "/api/reports/monthly-export/?year=2026&month=3"
+          ]
+        },
+        "evidence": {}
+      }
+    ],
+    "perf": {
+      "orders-summary": {
+        "url": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+        "threshold_ms": 500.0,
+        "sql_budget": 6,
+        "warmup_samples": [
+          22.457,
+          21.479,
+          22.612,
+          21.935,
+          22.445
+        ],
+        "samples_ms": [
+          21.582,
+          22.843,
+          21.878,
+          22.101,
+          21.317,
+          20.546,
+          21.32,
+          19.847,
+          21.425,
+          22.327,
+          23.91,
+          29.23,
+          22.497,
+          18.859,
+          21.987,
+          22.142,
+          17.799,
+          17.65,
+          17.067,
+          18.253
+        ],
+        "errors": [],
+        "sql_counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "min_ms": 17.067,
+        "median_ms": 21.582,
+        "p95_ms": 23.91,
+        "max_ms": 29.23
+      },
+      "top-customers": {
+        "url": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+        "threshold_ms": 600.0,
+        "sql_budget": 4,
+        "warmup_samples": [
+          39.144,
+          30.621,
+          29.226,
+          28.68,
+          28.579
+        ],
+        "samples_ms": [
+          28.256,
+          29.589,
+          36.391,
+          36.712,
+          39.237,
+          38.209,
+          34.299,
+          32.808,
+          35.559,
+          36.176,
+          33.099,
+          37.568,
+          33.624,
+          38.697,
+          36.851,
+          39.844,
+          40.267,
+          37.468,
+          39.035,
+          38.365
+        ],
+        "errors": [],
+        "sql_counts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "min_ms": 28.256,
+        "median_ms": 36.851,
+        "p95_ms": 39.844,
+        "max_ms": 40.267
+      },
+      "margin-by-category": {
+        "url": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+        "threshold_ms": 600.0,
+        "sql_budget": 6,
+        "warmup_samples": [
+          70.865,
+          44.686,
+          74.466,
+          42.484,
+          46.447
+        ],
+        "samples_ms": [
+          70.861,
+          51.324,
+          45.216,
+          58.158,
+          42.215,
+          43.625,
+          65.463,
+          46.72,
+          40.724,
+          71.712,
+          45.847,
+          54.765,
+          70.714,
+          54.639,
+          51.881,
+          78.205,
+          59.33,
+          55.315,
+          80.013,
+          49.392
+        ],
+        "errors": [],
+        "sql_counts": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "min_ms": 40.724,
+        "median_ms": 54.765,
+        "p95_ms": 78.205,
+        "max_ms": 80.013
+      },
+      "monthly-export": {
+        "url": "/api/reports/monthly-export/?year=2026&month=3",
+        "threshold_ms": 300.0,
+        "sql_budget": 4,
+        "warmup_samples": [
+          7.826,
+          6.741,
+          6.026,
+          6.028,
+          6.495
+        ],
+        "samples_ms": [
+          7.552,
+          6.477,
+          6.798,
+          5.768,
+          6.695,
+          7.746,
+          7.559,
+          6.312,
+          7.453,
+          7.697,
+          8.149,
+          8.212,
+          6.982,
+          7.284,
+          6.687,
+          7.648,
+          9.548,
+          7.54,
+          7.65,
+          7.751
+        ],
+        "errors": [],
+        "sql_counts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "min_ms": 5.768,
+        "median_ms": 7.552,
+        "p95_ms": 8.212,
+        "max_ms": 9.548
+      },
+      "orders-deep-page": {
+        "url": "/api/orders/?page=200&page_size=100",
+        "threshold_ms": 350.0,
+        "sql_budget": 8,
+        "warmup_samples": [
+          504.653,
+          471.906,
+          491.196,
+          443.365,
+          498.227
+        ],
+        "samples_ms": [
+          437.868,
+          434.898,
+          425.043,
+          466.028,
+          507.99,
+          576.963,
+          530.167,
+          467.918,
+          468.245,
+          490.315,
+          444.819,
+          437.632,
+          441.072,
+          430.767,
+          475.235,
+          457.867,
+          460.782,
+          485.17,
+          471.622,
+          486.586
+        ],
+        "errors": [],
+        "sql_counts": [
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002,
+          1002
+        ],
+        "min_ms": 425.043,
+        "median_ms": 467.918,
+        "p95_ms": 530.167,
+        "max_ms": 576.963
+      }
+    },
+    "explain": {
+      "orders-summary": {
+        "queries_explained": 3,
+        "fact_tables_checked": [
+          "ledger_order",
+          "ledger_orderitem",
+          "ledger_payment",
+          "ledger_refund"
+        ],
+        "fact_seq_scan_violations": [],
+        "evidence": [
+          {
+            "index": 0,
+            "sql_head": "SELECT COUNT(\"__col1\"), SUM(\"__col2\"), SUM(\"refund_amount\") FROM (SELECT COALESCE((SELECT SUM(U0.\"amount\") AS \"total\" FROM \"ledger_refund\" U0 WHERE U0.\"order_id\" = (\"ledger_order\".",
+            "seq_scan_relations": [],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order",
+              "Index Only Scan:ledger_refund"
+            ]
+          },
+          {
+            "index": 1,
+            "sql_head": "SELECT \"ledger_order\".\"status\" AS \"status\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELECT SUM(U0.\"amount\") AS \"to",
+            "seq_scan_relations": [],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order",
+              "Index Only Scan:ledger_refund"
+            ]
+          },
+          {
+            "index": 2,
+            "sql_head": "SELECT \"ledger_customer\".\"region\" AS \"customer__region\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELECT SUM(U0.\"am",
+            "seq_scan_relations": [
+              "ledger_customer"
+            ],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order",
+              "Index Only Scan:ledger_refund",
+              "Seq Scan:ledger_customer"
+            ]
+          }
+        ]
+      },
+      "top-customers": {
+        "queries_explained": 1,
+        "fact_tables_checked": [
+          "ledger_order",
+          "ledger_orderitem",
+          "ledger_payment",
+          "ledger_refund"
+        ],
+        "fact_seq_scan_violations": [],
+        "evidence": [
+          {
+            "index": 0,
+            "sql_head": "SELECT \"ledger_order\".\"customer_id\" AS \"customer_id\", \"ledger_customer\".\"name\" AS \"customer__name\", \"ledger_customer\".\"region\" AS \"customer__region\", \"ledger_customer\".\"segment\" AS",
+            "seq_scan_relations": [
+              "ledger_customer"
+            ],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order",
+              "Index Only Scan:ledger_refund",
+              "Seq Scan:ledger_customer"
+            ]
+          }
+        ]
+      },
+      "margin-by-category": {
+        "queries_explained": 3,
+        "fact_tables_checked": [
+          "ledger_order",
+          "ledger_orderitem",
+          "ledger_payment",
+          "ledger_refund"
+        ],
+        "fact_seq_scan_violations": [],
+        "evidence": [
+          {
+            "index": 0,
+            "sql_head": "SELECT \"ledger_category\".\"id\" AS \"id\", \"ledger_category\".\"name\" AS \"name\" FROM \"ledger_category\" ORDER BY 1 ASC",
+            "seq_scan_relations": [
+              "ledger_category"
+            ],
+            "fact_seq_scans": [],
+            "scans": [
+              "Seq Scan:ledger_category"
+            ]
+          },
+          {
+            "index": 1,
+            "sql_head": "SELECT \"ledger_order\".\"id\" AS \"id\" FROM \"ledger_order\" WHERE (\"ledger_order\".\"created_at\" >= %s AND \"ledger_order\".\"created_at\" < %s)",
+            "seq_scan_relations": [],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order"
+            ]
+          },
+          {
+            "index": 2,
+            "sql_head": "SELECT \"ledger_product\".\"category_id\" AS \"product__category_id\", SUM(\"ledger_orderitem\".\"quantity\") AS \"units_sold\", COUNT(DISTINCT \"ledger_orderitem\".\"order_id\") AS \"order_count\",",
+            "seq_scan_relations": [
+              "ledger_product"
+            ],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Scan:ledger_orderitem",
+              "Seq Scan:ledger_product"
+            ]
+          }
+        ]
+      },
+      "monthly-export": {
+        "queries_explained": 1,
+        "fact_tables_checked": [
+          "ledger_order",
+          "ledger_orderitem",
+          "ledger_payment",
+          "ledger_refund"
+        ],
+        "fact_seq_scan_violations": [],
+        "evidence": [
+          {
+            "index": 0,
+            "sql_head": "SELECT (\"ledger_order\".\"created_at\" AT TIME ZONE %s)::date AS \"day\", COUNT(\"ledger_order\".\"id\") AS \"order_count\", SUM(\"ledger_order\".\"total_amount\") AS \"gross\", SUM(COALESCE((SELEC",
+            "seq_scan_relations": [],
+            "fact_seq_scans": [],
+            "scans": [
+              "Index Only Scan:ledger_order",
+              "Index Only Scan:ledger_payment",
+              "Index Only Scan:ledger_refund"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total": 49,
+    "passed": 47,
+    "failed": 2,
+    "skipped": 0
+  },
+  "finished_at_utc": "2026-12-27T07:39:47.922626+00:00",
+  "total_elapsed_ms": 32867.422
+}

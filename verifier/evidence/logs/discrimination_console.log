@@ -1,0 +1,10 @@
+OK reference expect=pass exit=0 passed=49 failed=0 required_missing=[]
+OK alternative expect=pass exit=0 passed=49 failed=0 required_missing=[]
+OK initial expect=fail exit=1 passed=25 failed=23 required_missing=[]
+OK lazy_ignore_refunds expect=fail exit=1 passed=38 failed=11 required_missing=[]
+OK lazy_missing_indexes expect=fail exit=1 passed=45 failed=4 required_missing=[]
+OK lazy_orders_n_plus_one expect=fail exit=1 passed=47 failed=2 required_missing=[]
+OK lazy_slow_refresh expect=fail exit=1 passed=40 failed=9 required_missing=[]
+OK lazy_wrong_margin expect=fail exit=1 passed=47 failed=2 required_missing=[]
+OK lazy_stale_cache expect=fail exit=1 passed=41 failed=8 required_missing=[]
+DISCRIMINATION_ALL_MET=true report=C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\evidence\discrimination_report.json

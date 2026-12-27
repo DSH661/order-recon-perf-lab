@@ -1,0 +1,31 @@
+$ C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\.runtime\venv-20190\Scripts\python.exe C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\probe_checks.py --solution-dir C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\initial --goldens C:\Users\17893\Doubao\chats\2026-12-27\new-chat-36\order-recon-perf-lab\verifier\goldens\goldens.json --output C:\Users\17893\AppData\Local\Temp\verifier_probe_3q_8cvdk.json
+exit_code=0 elapsed_ms=69793.896
+
+--- stdout ---
+PROBE_SUMMARY {"failed": 23, "passed": 25, "skipped": 1, "total": 49}
+NOT_PASS fail refresh_contract
+NOT_PASS fail refresh_idempotent
+NOT_PASS fail freshness:orders-summary
+NOT_PASS fail freshness:margin-by-category
+NOT_PASS fail freshness:monthly-export
+NOT_PASS fail freshness:top-customers
+NOT_PASS fail freshness_cleanup
+NOT_PASS fail explain:orders-summary
+NOT_PASS fail perf:orders-summary
+NOT_PASS fail sql_budget:orders-summary
+NOT_PASS fail explain:top-customers
+NOT_PASS fail perf:top-customers
+NOT_PASS fail sql_budget:top-customers
+NOT_PASS fail explain:margin-by-category
+NOT_PASS fail perf:margin-by-category
+NOT_PASS fail sql_budget:margin-by-category
+NOT_PASS fail explain:monthly-export
+NOT_PASS fail perf:monthly-export
+NOT_PASS fail sql_budget:monthly-export
+NOT_PASS fail perf:orders-deep-page
+NOT_PASS fail sql_budget:orders-deep-page
+NOT_PASS fail perf:refresh
+NOT_PASS fail sql_budget:refresh
+NOT_PASS skipped perf:concurrency
+
+--- stderr ---

@@ -1,0 +1,5488 @@
+{
+  "policy_version": "order-recon-goldens-v1",
+  "dataset": {
+    "seed": 20260317,
+    "customers": 8000,
+    "orders": 50000,
+    "order_items": 150000,
+    "payments": 60000,
+    "refunds": 12000
+  },
+  "requests": [
+    {
+      "name": "summary_2026_q1",
+      "method": "GET",
+      "path": "/api/reports/orders-summary/?date_from=2026-01-01&date_to=2026-03-31",
+      "status": 200,
+      "body_sha256": "a3826eb5d62fa7d487e14fb0c4a9feeab480adbb192ce2f31e5b781fdf3ad27c",
+      "body": {
+        "date_from": "2026-01-01",
+        "date_to": "2026-03-31",
+        "order_count": 6165,
+        "gross_revenue": "6507181.40",
+        "refund_total": "580255.88",
+        "net_revenue": "5926925.52",
+        "average_order_value": "1055.50",
+        "by_status": [
+          {
+            "status": "completed",
+            "order_count": 1990,
+            "gross_revenue": "2101375.42",
+            "refund_total": "162722.64",
+            "net_revenue": "1938652.78"
+          },
+          {
+            "status": "paid",
+            "order_count": 3692,
+            "gross_revenue": "3880858.20",
+            "refund_total": "292558.05",
+            "net_revenue": "3588300.15"
+          },
+          {
+            "status": "refunded",
+            "order_count": 483,
+            "gross_revenue": "524947.78",
+            "refund_total": "124975.19",
+            "net_revenue": "399972.59"
+          }
+        ],
+        "by_region": [
+          {
+            "region": "Central",
+            "order_count": 1233,
+            "gross_revenue": "1299429.76",
+            "refund_total": "110235.54",
+            "net_revenue": "1189194.22"
+          },
+          {
+            "region": "East",
+            "order_count": 1233,
+            "gross_revenue": "1279500.74",
+            "refund_total": "106433.01",
+            "net_revenue": "1173067.73"
+          },
+          {
+            "region": "North",
+            "order_count": 1233,
+            "gross_revenue": "1289649.24",
+            "refund_total": "111629.65",
+            "net_revenue": "1178019.59"
+          },
+          {
+            "region": "South",
+            "order_count": 1233,
+            "gross_revenue": "1338432.53",
+            "refund_total": "118911.80",
+            "net_revenue": "1219520.73"
+          },
+          {
+            "region": "West",
+            "order_count": 1233,
+            "gross_revenue": "1300169.13",
+            "refund_total": "133045.88",
+            "net_revenue": "1167123.25"
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_2025_jun",
+      "method": "GET",
+      "path": "/api/reports/orders-summary/?date_from=2025-06-01&date_to=2025-06-30",
+      "status": 200,
+      "body_sha256": "ecc97d4c2d1c8e9e5010c2dc8ad8db9fd76c766fda51acab9fa37ac9c3e9e25e",
+      "body": {
+        "date_from": "2025-06-01",
+        "date_to": "2025-06-30",
+        "order_count": 2055,
+        "gross_revenue": "2164089.03",
+        "refund_total": "196121.83",
+        "net_revenue": "1967967.20",
+        "average_order_value": "1053.08",
+        "by_status": [
+          {
+            "status": "completed",
+            "order_count": 641,
+            "gross_revenue": "673637.66",
+            "refund_total": "60339.64",
+            "net_revenue": "613298.02"
+          },
+          {
+            "status": "paid",
+            "order_count": 1261,
+            "gross_revenue": "1331651.96",
+            "refund_total": "100916.70",
+            "net_revenue": "1230735.26"
+          },
+          {
+            "status": "refunded",
+            "order_count": 153,
+            "gross_revenue": "158799.41",
+            "refund_total": "34865.49",
+            "net_revenue": "123933.92"
+          }
+        ],
+        "by_region": [
+          {
+            "region": "Central",
+            "order_count": 411,
+            "gross_revenue": "437229.22",
+            "refund_total": "42349.78",
+            "net_revenue": "394879.44"
+          },
+          {
+            "region": "East",
+            "order_count": 411,
+            "gross_revenue": "431024.20",
+            "refund_total": "36352.46",
+            "net_revenue": "394671.74"
+          },
+          {
+            "region": "North",
+            "order_count": 411,
+            "gross_revenue": "435254.28",
+            "refund_total": "43555.39",
+            "net_revenue": "391698.89"
+          },
+          {
+            "region": "South",
+            "order_count": 411,
+            "gross_revenue": "428166.18",
+            "refund_total": "36235.40",
+            "net_revenue": "391930.78"
+          },
+          {
+            "region": "West",
+            "order_count": 411,
+            "gross_revenue": "432415.15",
+            "refund_total": "37628.80",
+            "net_revenue": "394786.35"
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_2026_q4",
+      "method": "GET",
+      "path": "/api/reports/orders-summary/?date_from=2026-10-01&date_to=2026-12-31",
+      "status": 200,
+      "body_sha256": "a65b6c3944226bebe99be2c585126995fc8e57646de72393d7ad11ee8f893be7",
+      "body": {
+        "date_from": "2026-10-01",
+        "date_to": "2026-12-31",
+        "order_count": 6301,
+        "gross_revenue": "6594653.09",
+        "refund_total": "578588.93",
+        "net_revenue": "6016064.16",
+        "average_order_value": "1046.60",
+        "by_status": [
+          {
+            "status": "completed",
+            "order_count": 2034,
+            "gross_revenue": "2113185.44",
+            "refund_total": "160046.53",
+            "net_revenue": "1953138.91"
+          },
+          {
+            "status": "paid",
+            "order_count": 3749,
+            "gross_revenue": "3924472.65",
+            "refund_total": "293338.53",
+            "net_revenue": "3631134.12"
+          },
+          {
+            "status": "refunded",
+            "order_count": 518,
+            "gross_revenue": "556995.00",
+            "refund_total": "125203.87",
+            "net_revenue": "431791.13"
+          }
+        ],
+        "by_region": [
+          {
+            "region": "Central",
+            "order_count": 1260,
+            "gross_revenue": "1303961.46",
+            "refund_total": "116836.27",
+            "net_revenue": "1187125.19"
+          },
+          {
+            "region": "East",
+            "order_count": 1260,
+            "gross_revenue": "1342525.67",
+            "refund_total": "109036.30",
+            "net_revenue": "1233489.37"
+          },
+          {
+            "region": "North",
+            "order_count": 1260,
+            "gross_revenue": "1329130.14",
+            "refund_total": "117669.52",
+            "net_revenue": "1211460.62"
+          },
+          {
+            "region": "South",
+            "order_count": 1260,
+            "gross_revenue": "1315403.79",
+            "refund_total": "118971.42",
+            "net_revenue": "1196432.37"
+          },
+          {
+            "region": "West",
+            "order_count": 1261,
+            "gross_revenue": "1303632.03",
+            "refund_total": "116075.42",
+            "net_revenue": "1187556.61"
+          }
+        ]
+      }
+    },
+    {
+      "name": "top_2026_q1_limit20",
+      "method": "GET",
+      "path": "/api/reports/top-customers/?limit=20&date_from=2026-01-01&date_to=2026-03-31",
+      "status": 200,
+      "body_sha256": "be1fba51eb8a0979bcd036f3f9e493408a965a66f8b9bc732a05ecef96f09518",
+      "body": {
+        "date_from": "2026-01-01",
+        "date_to": "2026-03-31",
+        "limit": 20,
+        "results": [
+          {
+            "rank": 1,
+            "customer_id": 3381,
+            "name": "Uma Jensen",
+            "region": "Central",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "3193.18",
+            "refund_total": "0.00",
+            "net_spend": "3193.18"
+          },
+          {
+            "rank": 2,
+            "customer_id": 4769,
+            "name": "Avery Vargas",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2877.35",
+            "refund_total": "0.00",
+            "net_spend": "2877.35"
+          },
+          {
+            "rank": 3,
+            "customer_id": 2524,
+            "name": "Cameron Owens",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2870.06",
+            "refund_total": "0.00",
+            "net_spend": "2870.06"
+          },
+          {
+            "rank": 4,
+            "customer_id": 3452,
+            "name": "Cameron Lopez",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2857.36",
+            "refund_total": "0.00",
+            "net_spend": "2857.36"
+          },
+          {
+            "rank": 5,
+            "customer_id": 5849,
+            "name": "Yuki Walker",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2804.61",
+            "refund_total": "0.00",
+            "net_spend": "2804.61"
+          },
+          {
+            "rank": 6,
+            "customer_id": 7139,
+            "name": "Casey Ford",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2797.67",
+            "refund_total": "0.00",
+            "net_spend": "2797.67"
+          },
+          {
+            "rank": 7,
+            "customer_id": 1260,
+            "name": "Logan Hayes",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2792.16",
+            "refund_total": "0.00",
+            "net_spend": "2792.16"
+          },
+          {
+            "rank": 8,
+            "customer_id": 6957,
+            "name": "Marlow Zamora",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2791.10",
+            "refund_total": "0.00",
+            "net_spend": "2791.10"
+          },
+          {
+            "rank": 9,
+            "customer_id": 4395,
+            "name": "Kai Jensen",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2737.12",
+            "refund_total": "0.00",
+            "net_spend": "2737.12"
+          },
+          {
+            "rank": 10,
+            "customer_id": 6190,
+            "name": "Noor Bennett",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2733.33",
+            "refund_total": "0.00",
+            "net_spend": "2733.33"
+          },
+          {
+            "rank": 11,
+            "customer_id": 6985,
+            "name": "Indigo Aster",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2729.36",
+            "refund_total": "0.00",
+            "net_spend": "2729.36"
+          },
+          {
+            "rank": 12,
+            "customer_id": 6632,
+            "name": "Harper Patel",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2723.33",
+            "refund_total": "0.00",
+            "net_spend": "2723.33"
+          },
+          {
+            "rank": 13,
+            "customer_id": 4016,
+            "name": "Parker Dalton",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2721.88",
+            "refund_total": "0.00",
+            "net_spend": "2721.88"
+          },
+          {
+            "rank": 14,
+            "customer_id": 6973,
+            "name": "Dakota Zamora",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2709.62",
+            "refund_total": "0.00",
+            "net_spend": "2709.62"
+          },
+          {
+            "rank": 15,
+            "customer_id": 4811,
+            "name": "Kai Walker",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2701.68",
+            "refund_total": "0.00",
+            "net_spend": "2701.68"
+          },
+          {
+            "rank": 16,
+            "customer_id": 1645,
+            "name": "Marlow Turner",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2630.37",
+            "refund_total": "0.00",
+            "net_spend": "2630.37"
+          },
+          {
+            "rank": 17,
+            "customer_id": 4168,
+            "name": "Harper Carter",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2610.09",
+            "refund_total": "0.00",
+            "net_spend": "2610.09"
+          },
+          {
+            "rank": 18,
+            "customer_id": 6010,
+            "name": "Zane Brooks",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2593.73",
+            "refund_total": "0.00",
+            "net_spend": "2593.73"
+          },
+          {
+            "rank": 19,
+            "customer_id": 3384,
+            "name": "Xander Jensen",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2550.96",
+            "refund_total": "0.00",
+            "net_spend": "2550.96"
+          },
+          {
+            "rank": 20,
+            "customer_id": 5854,
+            "name": "Emery Walker",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2548.12",
+            "refund_total": "0.00",
+            "net_spend": "2548.12"
+          }
+        ]
+      }
+    },
+    {
+      "name": "top_2025_trimestre_limit5",
+      "method": "GET",
+      "path": "/api/reports/top-customers/?limit=5&date_from=2025-05-01&date_to=2025-07-31",
+      "status": 200,
+      "body_sha256": "a86e3ed03ee9f46170db386c558493a6e533e32603a052807ac93de936c90508",
+      "body": {
+        "date_from": "2025-05-01",
+        "date_to": "2025-07-31",
+        "limit": 5,
+        "results": [
+          {
+            "rank": 1,
+            "customer_id": 1692,
+            "name": "Cameron Usman",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2986.35",
+            "refund_total": "0.00",
+            "net_spend": "2986.35"
+          },
+          {
+            "rank": 2,
+            "customer_id": 4331,
+            "name": "Kai Hayes",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2888.06",
+            "refund_total": "0.00",
+            "net_spend": "2888.06"
+          },
+          {
+            "rank": 3,
+            "customer_id": 864,
+            "name": "Skyler Aster",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2878.12",
+            "refund_total": "0.00",
+            "net_spend": "2878.12"
+          },
+          {
+            "rank": 4,
+            "customer_id": 4568,
+            "name": "Xander Owens",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2826.23",
+            "refund_total": "0.00",
+            "net_spend": "2826.23"
+          },
+          {
+            "rank": 5,
+            "customer_id": 4778,
+            "name": "Jordan Vargas",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2797.64",
+            "refund_total": "0.00",
+            "net_spend": "2797.64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "top_2026_dec_limit100",
+      "method": "GET",
+      "path": "/api/reports/top-customers/?limit=100&date_from=2026-12-01&date_to=2026-12-31",
+      "status": 200,
+      "body_sha256": "07f7a6150646fd1127784d7ebd40cbb33ebb5494ba2cbd2c0b1b9550639f9b11",
+      "body": {
+        "date_from": "2026-12-01",
+        "date_to": "2026-12-31",
+        "limit": 100,
+        "results": [
+          {
+            "rank": 1,
+            "customer_id": 540,
+            "name": "Cameron Quinn",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2995.29",
+            "refund_total": "0.00",
+            "net_spend": "2995.29"
+          },
+          {
+            "rank": 2,
+            "customer_id": 1830,
+            "name": "Finley Zamora",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2838.44",
+            "refund_total": "0.00",
+            "net_spend": "2838.44"
+          },
+          {
+            "rank": 3,
+            "customer_id": 1930,
+            "name": "Jordan Chen",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2749.81",
+            "refund_total": "0.00",
+            "net_spend": "2749.81"
+          },
+          {
+            "rank": 4,
+            "customer_id": 1517,
+            "name": "Marlow Patel",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2699.64",
+            "refund_total": "0.00",
+            "net_spend": "2699.64"
+          },
+          {
+            "rank": 5,
+            "customer_id": 648,
+            "name": "Harper Usman",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2695.20",
+            "refund_total": "0.00",
+            "net_spend": "2695.20"
+          },
+          {
+            "rank": 6,
+            "customer_id": 1706,
+            "name": "Jordan Vargas",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2616.08",
+            "refund_total": "0.00",
+            "net_spend": "2616.08"
+          },
+          {
+            "rank": 7,
+            "customer_id": 1,
+            "name": "Avery Adams",
+            "region": "Central",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2615.71",
+            "refund_total": "0.00",
+            "net_spend": "2615.71"
+          },
+          {
+            "rank": 8,
+            "customer_id": 1079,
+            "name": "Wren Bennett",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2594.80",
+            "refund_total": "0.00",
+            "net_spend": "2594.80"
+          },
+          {
+            "rank": 9,
+            "customer_id": 1076,
+            "name": "Taylor Bennett",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2563.42",
+            "refund_total": "0.00",
+            "net_spend": "2563.42"
+          },
+          {
+            "rank": 10,
+            "customer_id": 146,
+            "name": "Riley Evans",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2538.87",
+            "refund_total": "0.00",
+            "net_spend": "2538.87"
+          },
+          {
+            "rank": 11,
+            "customer_id": 1872,
+            "name": "Parker Aster",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2512.79",
+            "refund_total": "0.00",
+            "net_spend": "2512.79"
+          },
+          {
+            "rank": 12,
+            "customer_id": 259,
+            "name": "Casey Ibrahim",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2511.92",
+            "refund_total": "0.00",
+            "net_spend": "2511.92"
+          },
+          {
+            "rank": 13,
+            "customer_id": 1672,
+            "name": "Harper Usman",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2482.69",
+            "refund_total": "0.00",
+            "net_spend": "2482.69"
+          },
+          {
+            "rank": 14,
+            "customer_id": 752,
+            "name": "Parker Xu",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2479.81",
+            "refund_total": "0.00",
+            "net_spend": "2479.81"
+          },
+          {
+            "rank": 15,
+            "customer_id": 609,
+            "name": "Avery Turner",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2460.42",
+            "refund_total": "0.00",
+            "net_spend": "2460.42"
+          },
+          {
+            "rank": 16,
+            "customer_id": 972,
+            "name": "Logan Ellis",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2452.70",
+            "refund_total": "0.00",
+            "net_spend": "2452.70"
+          },
+          {
+            "rank": 17,
+            "customer_id": 652,
+            "name": "Logan Usman",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2431.72",
+            "refund_total": "0.00",
+            "net_spend": "2431.72"
+          },
+          {
+            "rank": 18,
+            "customer_id": 1221,
+            "name": "Ellis Garcia",
+            "region": "Central",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2430.01",
+            "refund_total": "0.00",
+            "net_spend": "2430.01"
+          },
+          {
+            "rank": 19,
+            "customer_id": 7910,
+            "name": "Finley Xu",
+            "region": "West",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2411.14",
+            "refund_total": "0.00",
+            "net_spend": "2411.14"
+          },
+          {
+            "rank": 20,
+            "customer_id": 1419,
+            "name": "Kai Morgan",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2358.89",
+            "refund_total": "0.00",
+            "net_spend": "2358.89"
+          },
+          {
+            "rank": 21,
+            "customer_id": 1868,
+            "name": "Logan Aster",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2347.69",
+            "refund_total": "0.00",
+            "net_spend": "2347.69"
+          },
+          {
+            "rank": 22,
+            "customer_id": 1901,
+            "name": "Marlow Brooks",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2344.64",
+            "refund_total": "0.00",
+            "net_spend": "2344.64"
+          },
+          {
+            "rank": 23,
+            "customer_id": 1494,
+            "name": "Vale Owens",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2342.23",
+            "refund_total": "0.00",
+            "net_spend": "2342.23"
+          },
+          {
+            "rank": 24,
+            "customer_id": 934,
+            "name": "Finley Dalton",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2326.08",
+            "refund_total": "0.00",
+            "net_spend": "2326.08"
+          },
+          {
+            "rank": 25,
+            "customer_id": 292,
+            "name": "Drew Jensen",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2320.17",
+            "refund_total": "0.00",
+            "net_spend": "2320.17"
+          },
+          {
+            "rank": 26,
+            "customer_id": 792,
+            "name": "Xander Young",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2274.28",
+            "refund_total": "0.00",
+            "net_spend": "2274.28"
+          },
+          {
+            "rank": 27,
+            "customer_id": 1489,
+            "name": "Quinn Owens",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2271.29",
+            "refund_total": "0.00",
+            "net_spend": "2271.29"
+          },
+          {
+            "rank": 28,
+            "customer_id": 612,
+            "name": "Drew Turner",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2269.86",
+            "refund_total": "0.00",
+            "net_spend": "2269.86"
+          },
+          {
+            "rank": 29,
+            "customer_id": 1133,
+            "name": "Marlow Diaz",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2260.49",
+            "refund_total": "0.00",
+            "net_spend": "2260.49"
+          },
+          {
+            "rank": 30,
+            "customer_id": 340,
+            "name": "Taylor Kim",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2256.47",
+            "refund_total": "0.00",
+            "net_spend": "2256.47"
+          },
+          {
+            "rank": 31,
+            "customer_id": 734,
+            "name": "Emery Walker",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2247.48",
+            "refund_total": "0.00",
+            "net_spend": "2247.48"
+          },
+          {
+            "rank": 32,
+            "customer_id": 777,
+            "name": "Indigo Young",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2240.96",
+            "refund_total": "0.00",
+            "net_spend": "2240.96"
+          },
+          {
+            "rank": 33,
+            "customer_id": 1183,
+            "name": "Frankie Evans",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2229.32",
+            "refund_total": "0.00",
+            "net_spend": "2229.32"
+          },
+          {
+            "rank": 34,
+            "customer_id": 1942,
+            "name": "Vale Chen",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2216.66",
+            "refund_total": "0.00",
+            "net_spend": "2216.66"
+          },
+          {
+            "rank": 35,
+            "customer_id": 239,
+            "name": "Oakley Hayes",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2199.99",
+            "refund_total": "0.00",
+            "net_spend": "2199.99"
+          },
+          {
+            "rank": 36,
+            "customer_id": 1024,
+            "name": "Skyler Ford",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2197.86",
+            "refund_total": "0.00",
+            "net_spend": "2197.86"
+          },
+          {
+            "rank": 37,
+            "customer_id": 1344,
+            "name": "Skyler Jensen",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2196.48",
+            "refund_total": "0.00",
+            "net_spend": "2196.48"
+          },
+          {
+            "rank": 38,
+            "customer_id": 1479,
+            "name": "Gray Owens",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2189.14",
+            "refund_total": "0.00",
+            "net_spend": "2189.14"
+          },
+          {
+            "rank": 39,
+            "customer_id": 339,
+            "name": "Sage Kim",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2154.62",
+            "refund_total": "0.00",
+            "net_spend": "2154.62"
+          },
+          {
+            "rank": 40,
+            "customer_id": 7907,
+            "name": "Casey Xu",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2138.39",
+            "refund_total": "0.00",
+            "net_spend": "2138.39"
+          },
+          {
+            "rank": 41,
+            "customer_id": 778,
+            "name": "Jordan Young",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2133.89",
+            "refund_total": "0.00",
+            "net_spend": "2133.89"
+          },
+          {
+            "rank": 42,
+            "customer_id": 1014,
+            "name": "Vale Ford",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2130.30",
+            "refund_total": "0.00",
+            "net_spend": "2130.30"
+          },
+          {
+            "rank": 43,
+            "customer_id": 698,
+            "name": "Zane Vargas",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2124.29",
+            "refund_total": "0.00",
+            "net_spend": "2124.29"
+          },
+          {
+            "rank": 44,
+            "customer_id": 1532,
+            "name": "Cameron Patel",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2120.16",
+            "refund_total": "0.00",
+            "net_spend": "2120.16"
+          },
+          {
+            "rank": 45,
+            "customer_id": 191,
+            "name": "Frankie Foster",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2109.79",
+            "refund_total": "0.00",
+            "net_spend": "2109.79"
+          },
+          {
+            "rank": 46,
+            "customer_id": 1394,
+            "name": "Riley Lopez",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2108.36",
+            "refund_total": "0.00",
+            "net_spend": "2108.36"
+          },
+          {
+            "rank": 47,
+            "customer_id": 7979,
+            "name": "Kai Zamora",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2098.68",
+            "refund_total": "0.00",
+            "net_spend": "2098.68"
+          },
+          {
+            "rank": 48,
+            "customer_id": 703,
+            "name": "Frankie Vargas",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2652.19",
+            "refund_total": "556.96",
+            "net_spend": "2095.23"
+          },
+          {
+            "rank": 49,
+            "customer_id": 14,
+            "name": "Noor Adams",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2087.60",
+            "refund_total": "0.00",
+            "net_spend": "2087.60"
+          },
+          {
+            "rank": 50,
+            "customer_id": 1690,
+            "name": "Zane Usman",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2085.12",
+            "refund_total": "0.00",
+            "net_spend": "2085.12"
+          },
+          {
+            "rank": 51,
+            "customer_id": 350,
+            "name": "Emery Kim",
+            "region": "West",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2073.04",
+            "refund_total": "0.00",
+            "net_spend": "2073.04"
+          },
+          {
+            "rank": 52,
+            "customer_id": 1012,
+            "name": "Taylor Ford",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2067.73",
+            "refund_total": "0.00",
+            "net_spend": "2067.73"
+          },
+          {
+            "rank": 53,
+            "customer_id": 999,
+            "name": "Gray Ford",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2041.77",
+            "refund_total": "0.00",
+            "net_spend": "2041.77"
+          },
+          {
+            "rank": 54,
+            "customer_id": 1342,
+            "name": "Emery Jensen",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "2041.26",
+            "refund_total": "0.00",
+            "net_spend": "2041.26"
+          },
+          {
+            "rank": 55,
+            "customer_id": 1753,
+            "name": "Yuki Walker",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2035.97",
+            "refund_total": "0.00",
+            "net_spend": "2035.97"
+          },
+          {
+            "rank": 56,
+            "customer_id": 1683,
+            "name": "Sage Usman",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "2025.94",
+            "refund_total": "0.00",
+            "net_spend": "2025.94"
+          },
+          {
+            "rank": 57,
+            "customer_id": 282,
+            "name": "Zane Ibrahim",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2022.32",
+            "refund_total": "0.00",
+            "net_spend": "2022.32"
+          },
+          {
+            "rank": 58,
+            "customer_id": 1676,
+            "name": "Logan Usman",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "2007.15",
+            "refund_total": "0.00",
+            "net_spend": "2007.15"
+          },
+          {
+            "rank": 59,
+            "customer_id": 1732,
+            "name": "Drew Walker",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1992.68",
+            "refund_total": "0.00",
+            "net_spend": "1992.68"
+          },
+          {
+            "rank": 60,
+            "customer_id": 854,
+            "name": "Vale Aster",
+            "region": "South",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1989.14",
+            "refund_total": "0.00",
+            "net_spend": "1989.14"
+          },
+          {
+            "rank": 61,
+            "customer_id": 1967,
+            "name": "Oakley Dalton",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1987.30",
+            "refund_total": "0.00",
+            "net_spend": "1987.30"
+          },
+          {
+            "rank": 62,
+            "customer_id": 1382,
+            "name": "Finley Lopez",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1985.03",
+            "refund_total": "0.00",
+            "net_spend": "1985.03"
+          },
+          {
+            "rank": 63,
+            "customer_id": 480,
+            "name": "Skyler Owens",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1983.66",
+            "refund_total": "0.00",
+            "net_spend": "1983.66"
+          },
+          {
+            "rank": 64,
+            "customer_id": 392,
+            "name": "Harper Morgan",
+            "region": "East",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1980.91",
+            "refund_total": "0.00",
+            "net_spend": "1980.91"
+          },
+          {
+            "rank": 65,
+            "customer_id": 78,
+            "name": "Noor Carter",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1967.97",
+            "refund_total": "0.00",
+            "net_spend": "1967.97"
+          },
+          {
+            "rank": 66,
+            "customer_id": 643,
+            "name": "Casey Usman",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1967.77",
+            "refund_total": "0.00",
+            "net_spend": "1967.77"
+          },
+          {
+            "rank": 67,
+            "customer_id": 64,
+            "name": "Skyler Bennett",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1966.59",
+            "refund_total": "0.00",
+            "net_spend": "1966.59"
+          },
+          {
+            "rank": 68,
+            "customer_id": 1215,
+            "name": "Frankie Foster",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1966.34",
+            "refund_total": "0.00",
+            "net_spend": "1966.34"
+          },
+          {
+            "rank": 69,
+            "customer_id": 1944,
+            "name": "Xander Chen",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1966.30",
+            "refund_total": "0.00",
+            "net_spend": "1966.30"
+          },
+          {
+            "rank": 70,
+            "customer_id": 1351,
+            "name": "Gray Kim",
+            "region": "Central",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1965.50",
+            "refund_total": "0.00",
+            "net_spend": "1965.50"
+          },
+          {
+            "rank": 71,
+            "customer_id": 1332,
+            "name": "Taylor Jensen",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1961.37",
+            "refund_total": "0.00",
+            "net_spend": "1961.37"
+          },
+          {
+            "rank": 72,
+            "customer_id": 1318,
+            "name": "Finley Jensen",
+            "region": "North",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1960.51",
+            "refund_total": "0.00",
+            "net_spend": "1960.51"
+          },
+          {
+            "rank": 73,
+            "customer_id": 1302,
+            "name": "Vale Ibrahim",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1959.76",
+            "refund_total": "0.00",
+            "net_spend": "1959.76"
+          },
+          {
+            "rank": 74,
+            "customer_id": 473,
+            "name": "Yuki Owens",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1959.16",
+            "refund_total": "0.00",
+            "net_spend": "1959.16"
+          },
+          {
+            "rank": 75,
+            "customer_id": 7879,
+            "name": "Gray Walker",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1958.10",
+            "refund_total": "0.00",
+            "net_spend": "1958.10"
+          },
+          {
+            "rank": 76,
+            "customer_id": 581,
+            "name": "Ellis Singh",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1954.10",
+            "refund_total": "0.00",
+            "net_spend": "1954.10"
+          },
+          {
+            "rank": 77,
+            "customer_id": 1242,
+            "name": "Zane Garcia",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1946.38",
+            "refund_total": "0.00",
+            "net_spend": "1946.38"
+          },
+          {
+            "rank": 78,
+            "customer_id": 666,
+            "name": "Zane Usman",
+            "region": "Central",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1944.36",
+            "refund_total": "0.00",
+            "net_spend": "1944.36"
+          },
+          {
+            "rank": 79,
+            "customer_id": 143,
+            "name": "Oakley Evans",
+            "region": "North",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1939.20",
+            "refund_total": "0.00",
+            "net_spend": "1939.20"
+          },
+          {
+            "rank": 80,
+            "customer_id": 1576,
+            "name": "Harper Reyes",
+            "region": "Central",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1930.64",
+            "refund_total": "0.00",
+            "net_spend": "1930.64"
+          },
+          {
+            "rank": 81,
+            "customer_id": 1782,
+            "name": "Vale Xu",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1921.19",
+            "refund_total": "0.00",
+            "net_spend": "1921.19"
+          },
+          {
+            "rank": 82,
+            "customer_id": 950,
+            "name": "Vale Dalton",
+            "region": "West",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1915.03",
+            "refund_total": "0.00",
+            "net_spend": "1915.03"
+          },
+          {
+            "rank": 83,
+            "customer_id": 525,
+            "name": "Marlow Quinn",
+            "region": "West",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1913.09",
+            "refund_total": "0.00",
+            "net_spend": "1913.09"
+          },
+          {
+            "rank": 84,
+            "customer_id": 286,
+            "name": "Emery Ibrahim",
+            "region": "Central",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1911.08",
+            "refund_total": "0.00",
+            "net_spend": "1911.08"
+          },
+          {
+            "rank": 85,
+            "customer_id": 487,
+            "name": "Gray Patel",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1902.05",
+            "refund_total": "0.00",
+            "net_spend": "1902.05"
+          },
+          {
+            "rank": 86,
+            "customer_id": 905,
+            "name": "Indigo Chen",
+            "region": "West",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1901.06",
+            "refund_total": "0.00",
+            "net_spend": "1901.06"
+          },
+          {
+            "rank": 87,
+            "customer_id": 528,
+            "name": "Parker Quinn",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1890.35",
+            "refund_total": "0.00",
+            "net_spend": "1890.35"
+          },
+          {
+            "rank": 88,
+            "customer_id": 574,
+            "name": "Emery Reyes",
+            "region": "South",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1886.81",
+            "refund_total": "0.00",
+            "net_spend": "1886.81"
+          },
+          {
+            "rank": 89,
+            "customer_id": 266,
+            "name": "Jordan Ibrahim",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1876.79",
+            "refund_total": "0.00",
+            "net_spend": "1876.79"
+          },
+          {
+            "rank": 90,
+            "customer_id": 858,
+            "name": "Zane Aster",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1874.58",
+            "refund_total": "0.00",
+            "net_spend": "1874.58"
+          },
+          {
+            "rank": 91,
+            "customer_id": 550,
+            "name": "Finley Reyes",
+            "region": "West",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1872.66",
+            "refund_total": "0.00",
+            "net_spend": "1872.66"
+          },
+          {
+            "rank": 92,
+            "customer_id": 1717,
+            "name": "Uma Vargas",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1871.57",
+            "refund_total": "0.00",
+            "net_spend": "1871.57"
+          },
+          {
+            "rank": 93,
+            "customer_id": 84,
+            "name": "Taylor Carter",
+            "region": "South",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1868.70",
+            "refund_total": "0.00",
+            "net_spend": "1868.70"
+          },
+          {
+            "rank": 94,
+            "customer_id": 7908,
+            "name": "Drew Xu",
+            "region": "North",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1867.75",
+            "refund_total": "0.00",
+            "net_spend": "1867.75"
+          },
+          {
+            "rank": 95,
+            "customer_id": 1392,
+            "name": "Parker Lopez",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1864.57",
+            "refund_total": "0.00",
+            "net_spend": "1864.57"
+          },
+          {
+            "rank": 96,
+            "customer_id": 1061,
+            "name": "Ellis Bennett",
+            "region": "Central",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1854.83",
+            "refund_total": "0.00",
+            "net_spend": "1854.83"
+          },
+          {
+            "rank": 97,
+            "customer_id": 727,
+            "name": "Wren Walker",
+            "region": "East",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1848.40",
+            "refund_total": "0.00",
+            "net_spend": "1848.40"
+          },
+          {
+            "rank": 98,
+            "customer_id": 756,
+            "name": "Taylor Xu",
+            "region": "Central",
+            "segment": "Enterprise",
+            "order_count": 1,
+            "gross_spend": "1845.50",
+            "refund_total": "0.00",
+            "net_spend": "1845.50"
+          },
+          {
+            "rank": 99,
+            "customer_id": 695,
+            "name": "Wren Vargas",
+            "region": "West",
+            "segment": "Consumer",
+            "order_count": 1,
+            "gross_spend": "1832.52",
+            "refund_total": "0.00",
+            "net_spend": "1832.52"
+          },
+          {
+            "rank": 100,
+            "customer_id": 552,
+            "name": "Harper Reyes",
+            "region": "East",
+            "segment": "SMB",
+            "order_count": 1,
+            "gross_spend": "1828.48",
+            "refund_total": "0.00",
+            "net_spend": "1828.48"
+          }
+        ]
+      }
+    },
+    {
+      "name": "margin_2026_q1",
+      "method": "GET",
+      "path": "/api/reports/margin-by-category/?date_from=2026-01-01&date_to=2026-03-31",
+      "status": 200,
+      "body_sha256": "d01ef4ca1b0a43b0cd669f20e023084754d591a9aa09283df2c10d8679ae3436",
+      "body": {
+        "date_from": "2026-01-01",
+        "date_to": "2026-03-31",
+        "results": [
+          {
+            "category_id": 6,
+            "category": "Cookware",
+            "units_sold": 1887,
+            "order_count": 720,
+            "gross_revenue": "346335.13",
+            "cogs": "230015.05",
+            "gross_margin": "116320.08",
+            "margin_pct": "33.59"
+          },
+          {
+            "category_id": 3,
+            "category": "Cameras",
+            "units_sold": 1931,
+            "order_count": 730,
+            "gross_revenue": "334639.43",
+            "cogs": "230185.84",
+            "gross_margin": "104453.59",
+            "margin_pct": "31.21"
+          },
+          {
+            "category_id": 16,
+            "category": "Kitchen",
+            "units_sold": 1999,
+            "order_count": 784,
+            "gross_revenue": "333094.72",
+            "cogs": "230253.32",
+            "gross_margin": "102841.40",
+            "margin_pct": "30.87"
+          },
+          {
+            "category_id": 19,
+            "category": "Office",
+            "units_sold": 1826,
+            "order_count": 723,
+            "gross_revenue": "315283.56",
+            "cogs": "214503.96",
+            "gross_margin": "100779.60",
+            "margin_pct": "31.96"
+          },
+          {
+            "category_id": 5,
+            "category": "Computers",
+            "units_sold": 1803,
+            "order_count": 715,
+            "gross_revenue": "303229.92",
+            "cogs": "206134.76",
+            "gross_margin": "97095.16",
+            "margin_pct": "32.02"
+          },
+          {
+            "category_id": 23,
+            "category": "Toys",
+            "units_sold": 1909,
+            "order_count": 729,
+            "gross_revenue": "326302.67",
+            "cogs": "232856.69",
+            "gross_margin": "93445.98",
+            "margin_pct": "28.64"
+          },
+          {
+            "category_id": 4,
+            "category": "Clothing",
+            "units_sold": 1906,
+            "order_count": 743,
+            "gross_revenue": "329425.90",
+            "cogs": "237091.31",
+            "gross_margin": "92334.59",
+            "margin_pct": "28.03"
+          },
+          {
+            "category_id": 22,
+            "category": "Shoes",
+            "units_sold": 1838,
+            "order_count": 726,
+            "gross_revenue": "261940.45",
+            "cogs": "174255.90",
+            "gross_margin": "87684.55",
+            "margin_pct": "33.47"
+          },
+          {
+            "category_id": 8,
+            "category": "Fitness",
+            "units_sold": 2016,
+            "order_count": 749,
+            "gross_revenue": "313630.36",
+            "cogs": "226046.82",
+            "gross_margin": "87583.54",
+            "margin_pct": "27.93"
+          },
+          {
+            "category_id": 13,
+            "category": "Health",
+            "units_sold": 1991,
+            "order_count": 752,
+            "gross_revenue": "232452.68",
+            "cogs": "145312.94",
+            "gross_margin": "87139.74",
+            "margin_pct": "37.49"
+          },
+          {
+            "category_id": 24,
+            "category": "Watches",
+            "units_sold": 1907,
+            "order_count": 735,
+            "gross_revenue": "274961.74",
+            "cogs": "190083.93",
+            "gross_margin": "84877.81",
+            "margin_pct": "30.87"
+          },
+          {
+            "category_id": 2,
+            "category": "Books",
+            "units_sold": 1821,
+            "order_count": 712,
+            "gross_revenue": "272920.05",
+            "cogs": "189150.09",
+            "gross_margin": "83769.96",
+            "margin_pct": "30.69"
+          },
+          {
+            "category_id": 1,
+            "category": "Audio",
+            "units_sold": 1967,
+            "order_count": 743,
+            "gross_revenue": "301613.41",
+            "cogs": "218092.80",
+            "gross_margin": "83520.61",
+            "margin_pct": "27.69"
+          },
+          {
+            "category_id": 7,
+            "category": "Cycling",
+            "units_sold": 2109,
+            "order_count": 796,
+            "gross_revenue": "318556.69",
+            "cogs": "236832.91",
+            "gross_margin": "81723.78",
+            "margin_pct": "25.65"
+          },
+          {
+            "category_id": 9,
+            "category": "Furniture",
+            "units_sold": 1978,
+            "order_count": 760,
+            "gross_revenue": "300106.62",
+            "cogs": "218944.10",
+            "gross_margin": "81162.52",
+            "margin_pct": "27.04"
+          },
+          {
+            "category_id": 15,
+            "category": "Jewelry",
+            "units_sold": 2036,
+            "order_count": 759,
+            "gross_revenue": "244310.43",
+            "cogs": "168758.43",
+            "gross_margin": "75552.00",
+            "margin_pct": "30.92"
+          },
+          {
+            "category_id": 17,
+            "category": "Lighting",
+            "units_sold": 1945,
+            "order_count": 751,
+            "gross_revenue": "257955.81",
+            "cogs": "183641.09",
+            "gross_margin": "74314.72",
+            "margin_pct": "28.81"
+          },
+          {
+            "category_id": 14,
+            "category": "Home Decor",
+            "units_sold": 1891,
+            "order_count": 727,
+            "gross_revenue": "253697.67",
+            "cogs": "179550.70",
+            "gross_margin": "74146.97",
+            "margin_pct": "29.23"
+          },
+          {
+            "category_id": 11,
+            "category": "Garden",
+            "units_sold": 1874,
+            "order_count": 734,
+            "gross_revenue": "221296.87",
+            "cogs": "149444.82",
+            "gross_margin": "71852.05",
+            "margin_pct": "32.47"
+          },
+          {
+            "category_id": 18,
+            "category": "Mobile",
+            "units_sold": 1907,
+            "order_count": 734,
+            "gross_revenue": "251718.02",
+            "cogs": "182461.20",
+            "gross_margin": "69256.82",
+            "margin_pct": "27.51"
+          },
+          {
+            "category_id": 12,
+            "category": "Grocery",
+            "units_sold": 1894,
+            "order_count": 732,
+            "gross_revenue": "245596.39",
+            "cogs": "176705.52",
+            "gross_margin": "68890.87",
+            "margin_pct": "28.05"
+          },
+          {
+            "category_id": 10,
+            "category": "Gaming",
+            "units_sold": 2029,
+            "order_count": 776,
+            "gross_revenue": "264548.74",
+            "cogs": "203160.52",
+            "gross_margin": "61388.22",
+            "margin_pct": "23.20"
+          },
+          {
+            "category_id": 21,
+            "category": "Pet Supplies",
+            "units_sold": 1989,
+            "order_count": 760,
+            "gross_revenue": "214800.87",
+            "cogs": "155397.86",
+            "gross_margin": "59403.01",
+            "margin_pct": "27.65"
+          },
+          {
+            "category_id": 20,
+            "category": "Outdoors",
+            "units_sold": 1912,
+            "order_count": 754,
+            "gross_revenue": "213980.27",
+            "cogs": "158536.10",
+            "gross_margin": "55444.17",
+            "margin_pct": "25.91"
+          }
+        ]
+      }
+    },
+    {
+      "name": "margin_2025_nov",
+      "method": "GET",
+      "path": "/api/reports/margin-by-category/?date_from=2025-11-01&date_to=2025-11-30",
+      "status": 200,
+      "body_sha256": "c33d57048084c5ef460e5081299efef583db60e3f85090726870122049a09c0b",
+      "body": {
+        "date_from": "2025-11-01",
+        "date_to": "2025-11-30",
+        "results": [
+          {
+            "category_id": 6,
+            "category": "Cookware",
+            "units_sold": 631,
+            "order_count": 237,
+            "gross_revenue": "121332.30",
+            "cogs": "81390.53",
+            "gross_margin": "39941.77",
+            "margin_pct": "32.92"
+          },
+          {
+            "category_id": 19,
+            "category": "Office",
+            "units_sold": 655,
+            "order_count": 251,
+            "gross_revenue": "112760.27",
+            "cogs": "75685.24",
+            "gross_margin": "37075.03",
+            "margin_pct": "32.88"
+          },
+          {
+            "category_id": 3,
+            "category": "Cameras",
+            "units_sold": 662,
+            "order_count": 255,
+            "gross_revenue": "112223.74",
+            "cogs": "76854.24",
+            "gross_margin": "35369.50",
+            "margin_pct": "31.52"
+          },
+          {
+            "category_id": 5,
+            "category": "Computers",
+            "units_sold": 642,
+            "order_count": 246,
+            "gross_revenue": "106606.66",
+            "cogs": "71925.80",
+            "gross_margin": "34680.86",
+            "margin_pct": "32.53"
+          },
+          {
+            "category_id": 23,
+            "category": "Toys",
+            "units_sold": 696,
+            "order_count": 269,
+            "gross_revenue": "114685.36",
+            "cogs": "80050.12",
+            "gross_margin": "34635.24",
+            "margin_pct": "30.20"
+          },
+          {
+            "category_id": 16,
+            "category": "Kitchen",
+            "units_sold": 626,
+            "order_count": 241,
+            "gross_revenue": "101317.73",
+            "cogs": "69229.90",
+            "gross_margin": "32087.83",
+            "margin_pct": "31.67"
+          },
+          {
+            "category_id": 2,
+            "category": "Books",
+            "units_sold": 660,
+            "order_count": 245,
+            "gross_revenue": "103813.55",
+            "cogs": "71893.59",
+            "gross_margin": "31919.96",
+            "margin_pct": "30.75"
+          },
+          {
+            "category_id": 24,
+            "category": "Watches",
+            "units_sold": 679,
+            "order_count": 261,
+            "gross_revenue": "104630.30",
+            "cogs": "73610.20",
+            "gross_margin": "31020.10",
+            "margin_pct": "29.65"
+          },
+          {
+            "category_id": 1,
+            "category": "Audio",
+            "units_sold": 665,
+            "order_count": 258,
+            "gross_revenue": "99935.49",
+            "cogs": "71318.78",
+            "gross_margin": "28616.71",
+            "margin_pct": "28.64"
+          },
+          {
+            "category_id": 8,
+            "category": "Fitness",
+            "units_sold": 634,
+            "order_count": 254,
+            "gross_revenue": "100114.28",
+            "cogs": "71770.02",
+            "gross_margin": "28344.26",
+            "margin_pct": "28.31"
+          },
+          {
+            "category_id": 4,
+            "category": "Clothing",
+            "units_sold": 591,
+            "order_count": 230,
+            "gross_revenue": "98294.99",
+            "cogs": "70163.17",
+            "gross_margin": "28131.82",
+            "margin_pct": "28.62"
+          },
+          {
+            "category_id": 9,
+            "category": "Furniture",
+            "units_sold": 672,
+            "order_count": 251,
+            "gross_revenue": "105485.72",
+            "cogs": "77741.73",
+            "gross_margin": "27743.99",
+            "margin_pct": "26.30"
+          },
+          {
+            "category_id": 13,
+            "category": "Health",
+            "units_sold": 602,
+            "order_count": 233,
+            "gross_revenue": "71742.07",
+            "cogs": "44691.96",
+            "gross_margin": "27050.11",
+            "margin_pct": "37.70"
+          },
+          {
+            "category_id": 15,
+            "category": "Jewelry",
+            "units_sold": 652,
+            "order_count": 245,
+            "gross_revenue": "84793.08",
+            "cogs": "58087.26",
+            "gross_margin": "26705.82",
+            "margin_pct": "31.50"
+          },
+          {
+            "category_id": 17,
+            "category": "Lighting",
+            "units_sold": 639,
+            "order_count": 239,
+            "gross_revenue": "88381.31",
+            "cogs": "62158.89",
+            "gross_margin": "26222.42",
+            "margin_pct": "29.67"
+          },
+          {
+            "category_id": 14,
+            "category": "Home Decor",
+            "units_sold": 638,
+            "order_count": 239,
+            "gross_revenue": "87625.88",
+            "cogs": "62055.55",
+            "gross_margin": "25570.33",
+            "margin_pct": "29.18"
+          },
+          {
+            "category_id": 22,
+            "category": "Shoes",
+            "units_sold": 582,
+            "order_count": 229,
+            "gross_revenue": "76068.85",
+            "cogs": "50550.59",
+            "gross_margin": "25518.26",
+            "margin_pct": "33.55"
+          },
+          {
+            "category_id": 18,
+            "category": "Mobile",
+            "units_sold": 682,
+            "order_count": 254,
+            "gross_revenue": "90658.86",
+            "cogs": "65361.58",
+            "gross_margin": "25297.28",
+            "margin_pct": "27.90"
+          },
+          {
+            "category_id": 12,
+            "category": "Grocery",
+            "units_sold": 671,
+            "order_count": 255,
+            "gross_revenue": "91718.10",
+            "cogs": "67103.29",
+            "gross_margin": "24614.81",
+            "margin_pct": "26.84"
+          },
+          {
+            "category_id": 11,
+            "category": "Garden",
+            "units_sold": 664,
+            "order_count": 256,
+            "gross_revenue": "76743.05",
+            "cogs": "52291.84",
+            "gross_margin": "24451.21",
+            "margin_pct": "31.86"
+          },
+          {
+            "category_id": 7,
+            "category": "Cycling",
+            "units_sold": 627,
+            "order_count": 245,
+            "gross_revenue": "90039.63",
+            "cogs": "66796.52",
+            "gross_margin": "23243.11",
+            "margin_pct": "25.81"
+          },
+          {
+            "category_id": 10,
+            "category": "Gaming",
+            "units_sold": 637,
+            "order_count": 248,
+            "gross_revenue": "91802.29",
+            "cogs": "70955.66",
+            "gross_margin": "20846.63",
+            "margin_pct": "22.71"
+          },
+          {
+            "category_id": 21,
+            "category": "Pet Supplies",
+            "units_sold": 669,
+            "order_count": 253,
+            "gross_revenue": "73830.63",
+            "cogs": "53957.34",
+            "gross_margin": "19873.29",
+            "margin_pct": "26.92"
+          },
+          {
+            "category_id": 20,
+            "category": "Outdoors",
+            "units_sold": 642,
+            "order_count": 254,
+            "gross_revenue": "65742.88",
+            "cogs": "49033.94",
+            "gross_margin": "16708.94",
+            "margin_pct": "25.42"
+          }
+        ]
+      }
+    },
+    {
+      "name": "monthly_2026_03",
+      "method": "GET",
+      "path": "/api/reports/monthly-export/?year=2026&month=3",
+      "status": 200,
+      "body_sha256": "e42eb2b6912489a067dd3e0301d27df94425f7b84a2efe4ec5c617f932f15af7",
+      "body": {
+        "year": 2026,
+        "month": 3,
+        "days": [
+          {
+            "date": "2026-03-01",
+            "order_count": 68,
+            "gross_revenue": "76056.77",
+            "refund_total": "8507.18",
+            "net_revenue": "67549.59",
+            "collected_total": "76056.77"
+          },
+          {
+            "date": "2026-03-02",
+            "order_count": 69,
+            "gross_revenue": "77862.08",
+            "refund_total": "9992.98",
+            "net_revenue": "67869.10",
+            "collected_total": "77862.08"
+          },
+          {
+            "date": "2026-03-03",
+            "order_count": 68,
+            "gross_revenue": "74873.27",
+            "refund_total": "5100.70",
+            "net_revenue": "69772.57",
+            "collected_total": "74873.27"
+          },
+          {
+            "date": "2026-03-04",
+            "order_count": 69,
+            "gross_revenue": "69993.33",
+            "refund_total": "3939.01",
+            "net_revenue": "66054.32",
+            "collected_total": "69993.33"
+          },
+          {
+            "date": "2026-03-05",
+            "order_count": 68,
+            "gross_revenue": "72008.61",
+            "refund_total": "5742.61",
+            "net_revenue": "66266.00",
+            "collected_total": "72008.61"
+          },
+          {
+            "date": "2026-03-06",
+            "order_count": 69,
+            "gross_revenue": "78281.39",
+            "refund_total": "4958.69",
+            "net_revenue": "73322.70",
+            "collected_total": "78281.39"
+          },
+          {
+            "date": "2026-03-07",
+            "order_count": 68,
+            "gross_revenue": "73268.40",
+            "refund_total": "6848.73",
+            "net_revenue": "66419.67",
+            "collected_total": "73268.40"
+          },
+          {
+            "date": "2026-03-08",
+            "order_count": 69,
+            "gross_revenue": "73078.17",
+            "refund_total": "2923.20",
+            "net_revenue": "70154.97",
+            "collected_total": "73078.17"
+          },
+          {
+            "date": "2026-03-09",
+            "order_count": 68,
+            "gross_revenue": "73279.95",
+            "refund_total": "3260.18",
+            "net_revenue": "70019.77",
+            "collected_total": "73279.95"
+          },
+          {
+            "date": "2026-03-10",
+            "order_count": 69,
+            "gross_revenue": "68287.77",
+            "refund_total": "7433.68",
+            "net_revenue": "60854.09",
+            "collected_total": "68287.77"
+          },
+          {
+            "date": "2026-03-11",
+            "order_count": 68,
+            "gross_revenue": "68126.68",
+            "refund_total": "5353.00",
+            "net_revenue": "62773.68",
+            "collected_total": "68126.68"
+          },
+          {
+            "date": "2026-03-12",
+            "order_count": 69,
+            "gross_revenue": "77711.30",
+            "refund_total": "7594.84",
+            "net_revenue": "70116.46",
+            "collected_total": "77711.30"
+          },
+          {
+            "date": "2026-03-13",
+            "order_count": 68,
+            "gross_revenue": "68887.69",
+            "refund_total": "2732.94",
+            "net_revenue": "66154.75",
+            "collected_total": "68887.69"
+          },
+          {
+            "date": "2026-03-14",
+            "order_count": 68,
+            "gross_revenue": "71970.01",
+            "refund_total": "4168.46",
+            "net_revenue": "67801.55",
+            "collected_total": "71970.01"
+          },
+          {
+            "date": "2026-03-15",
+            "order_count": 69,
+            "gross_revenue": "78271.81",
+            "refund_total": "6491.66",
+            "net_revenue": "71780.15",
+            "collected_total": "78271.81"
+          },
+          {
+            "date": "2026-03-16",
+            "order_count": 68,
+            "gross_revenue": "69579.71",
+            "refund_total": "9494.03",
+            "net_revenue": "60085.68",
+            "collected_total": "69579.71"
+          },
+          {
+            "date": "2026-03-17",
+            "order_count": 69,
+            "gross_revenue": "72393.24",
+            "refund_total": "6361.34",
+            "net_revenue": "66031.90",
+            "collected_total": "72393.24"
+          },
+          {
+            "date": "2026-03-18",
+            "order_count": 68,
+            "gross_revenue": "68588.56",
+            "refund_total": "8647.77",
+            "net_revenue": "59940.79",
+            "collected_total": "68588.56"
+          },
+          {
+            "date": "2026-03-19",
+            "order_count": 69,
+            "gross_revenue": "75217.32",
+            "refund_total": "7096.26",
+            "net_revenue": "68121.06",
+            "collected_total": "75217.32"
+          },
+          {
+            "date": "2026-03-20",
+            "order_count": 68,
+            "gross_revenue": "72574.46",
+            "refund_total": "5141.39",
+            "net_revenue": "67433.07",
+            "collected_total": "72574.46"
+          },
+          {
+            "date": "2026-03-21",
+            "order_count": 69,
+            "gross_revenue": "71633.17",
+            "refund_total": "5734.46",
+            "net_revenue": "65898.71",
+            "collected_total": "71633.17"
+          },
+          {
+            "date": "2026-03-22",
+            "order_count": 68,
+            "gross_revenue": "72575.81",
+            "refund_total": "5826.71",
+            "net_revenue": "66749.10",
+            "collected_total": "72575.81"
+          },
+          {
+            "date": "2026-03-23",
+            "order_count": 69,
+            "gross_revenue": "74939.49",
+            "refund_total": "7191.31",
+            "net_revenue": "67748.18",
+            "collected_total": "74939.49"
+          },
+          {
+            "date": "2026-03-24",
+            "order_count": 68,
+            "gross_revenue": "76468.89",
+            "refund_total": "4990.50",
+            "net_revenue": "71478.39",
+            "collected_total": "76468.89"
+          },
+          {
+            "date": "2026-03-25",
+            "order_count": 69,
+            "gross_revenue": "75357.12",
+            "refund_total": "6296.28",
+            "net_revenue": "69060.84",
+            "collected_total": "75357.12"
+          },
+          {
+            "date": "2026-03-26",
+            "order_count": 68,
+            "gross_revenue": "77663.07",
+            "refund_total": "10760.43",
+            "net_revenue": "66902.64",
+            "collected_total": "77663.07"
+          },
+          {
+            "date": "2026-03-27",
+            "order_count": 69,
+            "gross_revenue": "75914.70",
+            "refund_total": "7121.16",
+            "net_revenue": "68793.54",
+            "collected_total": "75914.70"
+          },
+          {
+            "date": "2026-03-28",
+            "order_count": 68,
+            "gross_revenue": "66147.98",
+            "refund_total": "2402.15",
+            "net_revenue": "63745.83",
+            "collected_total": "66147.98"
+          },
+          {
+            "date": "2026-03-29",
+            "order_count": 69,
+            "gross_revenue": "72370.80",
+            "refund_total": "4153.45",
+            "net_revenue": "68217.35",
+            "collected_total": "72370.80"
+          },
+          {
+            "date": "2026-03-30",
+            "order_count": 68,
+            "gross_revenue": "69012.96",
+            "refund_total": "4501.60",
+            "net_revenue": "64511.36",
+            "collected_total": "69012.96"
+          },
+          {
+            "date": "2026-03-31",
+            "order_count": 69,
+            "gross_revenue": "75326.05",
+            "refund_total": "5205.89",
+            "net_revenue": "70120.16",
+            "collected_total": "75326.05"
+          }
+        ],
+        "totals": {
+          "order_count": 2123,
+          "gross_revenue": "2267720.56",
+          "refund_total": "185972.59",
+          "net_revenue": "2081747.97",
+          "collected_total": "2267720.56"
+        }
+      }
+    },
+    {
+      "name": "monthly_2025_12",
+      "method": "GET",
+      "path": "/api/reports/monthly-export/?year=2025&month=12",
+      "status": 200,
+      "body_sha256": "9373d2cda55b6189170f570b2827b0873530d46ec5cf2362bd350c6bc1742209",
+      "body": {
+        "year": 2025,
+        "month": 12,
+        "days": [
+          {
+            "date": "2025-12-01",
+            "order_count": 69,
+            "gross_revenue": "72114.88",
+            "refund_total": "5030.11",
+            "net_revenue": "67084.77",
+            "collected_total": "72114.88"
+          },
+          {
+            "date": "2025-12-02",
+            "order_count": 68,
+            "gross_revenue": "67100.69",
+            "refund_total": "6722.47",
+            "net_revenue": "60378.22",
+            "collected_total": "67100.69"
+          },
+          {
+            "date": "2025-12-03",
+            "order_count": 69,
+            "gross_revenue": "75801.10",
+            "refund_total": "10711.26",
+            "net_revenue": "65089.84",
+            "collected_total": "75801.10"
+          },
+          {
+            "date": "2025-12-04",
+            "order_count": 68,
+            "gross_revenue": "66609.31",
+            "refund_total": "8118.36",
+            "net_revenue": "58490.95",
+            "collected_total": "66609.31"
+          },
+          {
+            "date": "2025-12-05",
+            "order_count": 69,
+            "gross_revenue": "67211.39",
+            "refund_total": "5643.36",
+            "net_revenue": "61568.03",
+            "collected_total": "67211.39"
+          },
+          {
+            "date": "2025-12-06",
+            "order_count": 68,
+            "gross_revenue": "70330.65",
+            "refund_total": "7942.23",
+            "net_revenue": "62388.42",
+            "collected_total": "70330.65"
+          },
+          {
+            "date": "2025-12-07",
+            "order_count": 69,
+            "gross_revenue": "70346.99",
+            "refund_total": "5609.68",
+            "net_revenue": "64737.31",
+            "collected_total": "70346.99"
+          },
+          {
+            "date": "2025-12-08",
+            "order_count": 68,
+            "gross_revenue": "73227.27",
+            "refund_total": "6195.57",
+            "net_revenue": "67031.70",
+            "collected_total": "73227.27"
+          },
+          {
+            "date": "2025-12-09",
+            "order_count": 69,
+            "gross_revenue": "68321.55",
+            "refund_total": "6014.61",
+            "net_revenue": "62306.94",
+            "collected_total": "68321.55"
+          },
+          {
+            "date": "2025-12-10",
+            "order_count": 68,
+            "gross_revenue": "72783.92",
+            "refund_total": "4323.24",
+            "net_revenue": "68460.68",
+            "collected_total": "72783.92"
+          },
+          {
+            "date": "2025-12-11",
+            "order_count": 69,
+            "gross_revenue": "75643.99",
+            "refund_total": "6443.65",
+            "net_revenue": "69200.34",
+            "collected_total": "75643.99"
+          },
+          {
+            "date": "2025-12-12",
+            "order_count": 68,
+            "gross_revenue": "71397.66",
+            "refund_total": "3643.61",
+            "net_revenue": "67754.05",
+            "collected_total": "71397.66"
+          },
+          {
+            "date": "2025-12-13",
+            "order_count": 69,
+            "gross_revenue": "73745.18",
+            "refund_total": "6272.56",
+            "net_revenue": "67472.62",
+            "collected_total": "73745.18"
+          },
+          {
+            "date": "2025-12-14",
+            "order_count": 68,
+            "gross_revenue": "75291.19",
+            "refund_total": "6755.86",
+            "net_revenue": "68535.33",
+            "collected_total": "75291.19"
+          },
+          {
+            "date": "2025-12-15",
+            "order_count": 69,
+            "gross_revenue": "71329.91",
+            "refund_total": "5807.29",
+            "net_revenue": "65522.62",
+            "collected_total": "71329.91"
+          },
+          {
+            "date": "2025-12-16",
+            "order_count": 68,
+            "gross_revenue": "70847.20",
+            "refund_total": "8075.21",
+            "net_revenue": "62771.99",
+            "collected_total": "70847.20"
+          },
+          {
+            "date": "2025-12-17",
+            "order_count": 69,
+            "gross_revenue": "66747.66",
+            "refund_total": "5419.53",
+            "net_revenue": "61328.13",
+            "collected_total": "66747.66"
+          },
+          {
+            "date": "2025-12-18",
+            "order_count": 68,
+            "gross_revenue": "73576.29",
+            "refund_total": "7343.74",
+            "net_revenue": "66232.55",
+            "collected_total": "73576.29"
+          },
+          {
+            "date": "2025-12-19",
+            "order_count": 69,
+            "gross_revenue": "68798.91",
+            "refund_total": "5819.21",
+            "net_revenue": "62979.70",
+            "collected_total": "68798.91"
+          },
+          {
+            "date": "2025-12-20",
+            "order_count": 68,
+            "gross_revenue": "72613.40",
+            "refund_total": "6019.30",
+            "net_revenue": "66594.10",
+            "collected_total": "72613.40"
+          },
+          {
+            "date": "2025-12-21",
+            "order_count": 69,
+            "gross_revenue": "72578.97",
+            "refund_total": "8336.46",
+            "net_revenue": "64242.51",
+            "collected_total": "72578.97"
+          },
+          {
+            "date": "2025-12-22",
+            "order_count": 68,
+            "gross_revenue": "76261.77",
+            "refund_total": "6952.23",
+            "net_revenue": "69309.54",
+            "collected_total": "76261.77"
+          },
+          {
+            "date": "2025-12-23",
+            "order_count": 69,
+            "gross_revenue": "72112.57",
+            "refund_total": "5396.49",
+            "net_revenue": "66716.08",
+            "collected_total": "72112.57"
+          },
+          {
+            "date": "2025-12-24",
+            "order_count": 68,
+            "gross_revenue": "70230.75",
+            "refund_total": "5659.51",
+            "net_revenue": "64571.24",
+            "collected_total": "70230.75"
+          },
+          {
+            "date": "2025-12-25",
+            "order_count": 69,
+            "gross_revenue": "75250.22",
+            "refund_total": "6667.25",
+            "net_revenue": "68582.97",
+            "collected_total": "75250.22"
+          },
+          {
+            "date": "2025-12-26",
+            "order_count": 68,
+            "gross_revenue": "74072.89",
+            "refund_total": "2855.68",
+            "net_revenue": "71217.21",
+            "collected_total": "74072.89"
+          },
+          {
+            "date": "2025-12-27",
+            "order_count": 69,
+            "gross_revenue": "74930.89",
+            "refund_total": "11561.18",
+            "net_revenue": "63369.71",
+            "collected_total": "74930.89"
+          },
+          {
+            "date": "2025-12-28",
+            "order_count": 68,
+            "gross_revenue": "77137.09",
+            "refund_total": "7156.01",
+            "net_revenue": "69981.08",
+            "collected_total": "77137.09"
+          },
+          {
+            "date": "2025-12-29",
+            "order_count": 69,
+            "gross_revenue": "71405.73",
+            "refund_total": "6558.88",
+            "net_revenue": "64846.85",
+            "collected_total": "71405.73"
+          },
+          {
+            "date": "2025-12-30",
+            "order_count": 68,
+            "gross_revenue": "72514.58",
+            "refund_total": "4851.14",
+            "net_revenue": "67663.44",
+            "collected_total": "72514.58"
+          },
+          {
+            "date": "2025-12-31",
+            "order_count": 68,
+            "gross_revenue": "73630.50",
+            "refund_total": "7742.98",
+            "net_revenue": "65887.52",
+            "collected_total": "73630.50"
+          }
+        ],
+        "totals": {
+          "order_count": 2123,
+          "gross_revenue": "2233965.10",
+          "refund_total": "201648.66",
+          "net_revenue": "2032316.44",
+          "collected_total": "2233965.10"
+        }
+      }
+    },
+    {
+      "name": "orders_page1",
+      "method": "GET",
+      "path": "/api/orders/?page=1&page_size=25",
+      "status": 200,
+      "body_sha256": "7cb3c9bd200fb0a5da4d78a13501bc5eed8d5ae8617ab5a66d4d9162225faf68",
+      "body": {
+        "count": 50000,
+        "page": 1,
+        "page_size": 25,
+        "total_pages": 2000,
+        "results": [
+          {
+            "id": 50000,
+            "order_no": "ORD-050000",
+            "status": "paid",
+            "created_at": "2026-12-31T23:38:59Z",
+            "total_amount": "1392.02",
+            "customer": {
+              "id": 2000,
+              "name": "Parker Ellis",
+              "region": "West",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 22,
+                "sku": "SKU-03-02",
+                "product_name": "Cameras Item 02",
+                "category": "Cameras",
+                "quantity": 2,
+                "unit_price": "255.01",
+                "line_total": "510.02"
+              },
+              {
+                "product_id": 61,
+                "sku": "SKU-07-01",
+                "product_name": "Cycling Item 01",
+                "category": "Cycling",
+                "quantity": 4,
+                "unit_price": "82.37",
+                "line_total": "329.48"
+              },
+              {
+                "product_id": 10,
+                "sku": "SKU-01-10",
+                "product_name": "Audio Item 10",
+                "category": "Audio",
+                "quantity": 3,
+                "unit_price": "235.73",
+                "line_total": "707.19"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59999,
+                "amount": "556.81",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T01:04:59Z"
+              },
+              {
+                "id": 60000,
+                "amount": "835.21",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T02:04:59Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49999,
+            "order_no": "ORD-049999",
+            "status": "paid",
+            "created_at": "2026-12-31T23:17:57Z",
+            "total_amount": "714.25",
+            "customer": {
+              "id": 1999,
+              "name": "Oakley Ellis",
+              "region": "South",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 196,
+                "sku": "SKU-20-06",
+                "product_name": "Outdoors Item 06",
+                "category": "Outdoors",
+                "quantity": 4,
+                "unit_price": "8.19",
+                "line_total": "32.76"
+              },
+              {
+                "product_id": 173,
+                "sku": "SKU-18-03",
+                "product_name": "Mobile Item 03",
+                "category": "Mobile",
+                "quantity": 4,
+                "unit_price": "119.89",
+                "line_total": "479.56"
+              },
+              {
+                "product_id": 62,
+                "sku": "SKU-07-02",
+                "product_name": "Cycling Item 02",
+                "category": "Cycling",
+                "quantity": 4,
+                "unit_price": "59.88",
+                "line_total": "239.52"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59998,
+                "amount": "714.25",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T02:08:57Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49998,
+            "order_no": "ORD-049998",
+            "status": "refunded",
+            "created_at": "2026-12-31T22:56:56Z",
+            "total_amount": "578.58",
+            "customer": {
+              "id": 1998,
+              "name": "Noor Ellis",
+              "region": "North",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 124,
+                "sku": "SKU-13-04",
+                "product_name": "Health Item 04",
+                "category": "Health",
+                "quantity": 2,
+                "unit_price": "13.42",
+                "line_total": "26.84"
+              },
+              {
+                "product_id": 174,
+                "sku": "SKU-18-04",
+                "product_name": "Mobile Item 04",
+                "category": "Mobile",
+                "quantity": 3,
+                "unit_price": "115.01",
+                "line_total": "345.03"
+              },
+              {
+                "product_id": 121,
+                "sku": "SKU-13-01",
+                "product_name": "Health Item 01",
+                "category": "Health",
+                "quantity": 4,
+                "unit_price": "50.43",
+                "line_total": "201.72"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59997,
+                "amount": "578.58",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T01:28:56Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 12000,
+                "amount": "578.58",
+                "reason": "duplicate",
+                "status": "completed",
+                "refunded_at": "2027-01-14T23:35:56Z"
+              }
+            ]
+          },
+          {
+            "id": 49997,
+            "order_no": "ORD-049997",
+            "status": "completed",
+            "created_at": "2026-12-31T22:35:54Z",
+            "total_amount": "932.42",
+            "customer": {
+              "id": 1997,
+              "name": "Marlow Ellis",
+              "region": "East",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 110,
+                "sku": "SKU-11-10",
+                "product_name": "Garden Item 10",
+                "category": "Garden",
+                "quantity": 3,
+                "unit_price": "66.60",
+                "line_total": "199.80"
+              },
+              {
+                "product_id": 186,
+                "sku": "SKU-19-06",
+                "product_name": "Office Item 06",
+                "category": "Office",
+                "quantity": 2,
+                "unit_price": "279.02",
+                "line_total": "558.04"
+              },
+              {
+                "product_id": 171,
+                "sku": "SKU-18-01",
+                "product_name": "Mobile Item 01",
+                "category": "Mobile",
+                "quantity": 3,
+                "unit_price": "90.88",
+                "line_total": "272.64"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59996,
+                "amount": "932.42",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T23:10:54Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11999,
+                "amount": "242.43",
+                "reason": "billing_error",
+                "status": "completed",
+                "refunded_at": "2027-01-05T19:49:54Z"
+              }
+            ]
+          },
+          {
+            "id": 49996,
+            "order_no": "ORD-049996",
+            "status": "completed",
+            "created_at": "2026-12-31T22:14:53Z",
+            "total_amount": "428.78",
+            "customer": {
+              "id": 1996,
+              "name": "Logan Ellis",
+              "region": "Central",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 212,
+                "sku": "SKU-22-02",
+                "product_name": "Shoes Item 02",
+                "category": "Shoes",
+                "quantity": 4,
+                "unit_price": "50.46",
+                "line_total": "201.84"
+              },
+              {
+                "product_id": 163,
+                "sku": "SKU-17-03",
+                "product_name": "Lighting Item 03",
+                "category": "Lighting",
+                "quantity": 1,
+                "unit_price": "88.14",
+                "line_total": "88.14"
+              },
+              {
+                "product_id": 202,
+                "sku": "SKU-21-02",
+                "product_name": "Pet Supplies Item 02",
+                "category": "Pet Supplies",
+                "quantity": 4,
+                "unit_price": "39.03",
+                "line_total": "156.12"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59995,
+                "amount": "428.78",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T23:38:53Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11998,
+                "amount": "128.63",
+                "reason": "billing_error",
+                "status": "completed",
+                "refunded_at": "2027-01-02T23:44:53Z"
+              }
+            ]
+          },
+          {
+            "id": 49995,
+            "order_no": "ORD-049995",
+            "status": "paid",
+            "created_at": "2026-12-31T21:53:51Z",
+            "total_amount": "314.44",
+            "customer": {
+              "id": 1995,
+              "name": "Kai Ellis",
+              "region": "West",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 227,
+                "sku": "SKU-23-07",
+                "product_name": "Toys Item 07",
+                "category": "Toys",
+                "quantity": 2,
+                "unit_price": "55.02",
+                "line_total": "110.04"
+              },
+              {
+                "product_id": 53,
+                "sku": "SKU-06-03",
+                "product_name": "Cookware Item 03",
+                "category": "Cookware",
+                "quantity": 1,
+                "unit_price": "56.93",
+                "line_total": "56.93"
+              },
+              {
+                "product_id": 101,
+                "sku": "SKU-11-01",
+                "product_name": "Garden Item 01",
+                "category": "Garden",
+                "quantity": 1,
+                "unit_price": "147.47",
+                "line_total": "147.47"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59993,
+                "amount": "125.78",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T00:51:51Z"
+              },
+              {
+                "id": 59994,
+                "amount": "188.66",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2027-01-01T01:51:51Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49994,
+            "order_no": "ORD-049994",
+            "status": "completed",
+            "created_at": "2026-12-31T21:32:50Z",
+            "total_amount": "657.50",
+            "customer": {
+              "id": 1994,
+              "name": "Jordan Ellis",
+              "region": "South",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 13,
+                "sku": "SKU-02-03",
+                "product_name": "Books Item 03",
+                "category": "Books",
+                "quantity": 4,
+                "unit_price": "18.56",
+                "line_total": "74.24"
+              },
+              {
+                "product_id": 74,
+                "sku": "SKU-08-04",
+                "product_name": "Fitness Item 04",
+                "category": "Fitness",
+                "quantity": 3,
+                "unit_price": "131.46",
+                "line_total": "394.38"
+              },
+              {
+                "product_id": 191,
+                "sku": "SKU-20-01",
+                "product_name": "Outdoors Item 01",
+                "category": "Outdoors",
+                "quantity": 2,
+                "unit_price": "94.44",
+                "line_total": "188.88"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59992,
+                "amount": "657.50",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T23:26:50Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49993,
+            "order_no": "ORD-049993",
+            "status": "completed",
+            "created_at": "2026-12-31T21:11:48Z",
+            "total_amount": "1286.47",
+            "customer": {
+              "id": 1993,
+              "name": "Indigo Ellis",
+              "region": "North",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 182,
+                "sku": "SKU-19-02",
+                "product_name": "Office Item 02",
+                "category": "Office",
+                "quantity": 4,
+                "unit_price": "134.18",
+                "line_total": "536.72"
+              },
+              {
+                "product_id": 240,
+                "sku": "SKU-24-10",
+                "product_name": "Watches Item 10",
+                "category": "Watches",
+                "quantity": 2,
+                "unit_price": "170.00",
+                "line_total": "340.00"
+              },
+              {
+                "product_id": 52,
+                "sku": "SKU-06-02",
+                "product_name": "Cookware Item 02",
+                "category": "Cookware",
+                "quantity": 3,
+                "unit_price": "180.53",
+                "line_total": "541.59"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59991,
+                "amount": "1286.47",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T21:17:48Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49992,
+            "order_no": "ORD-049992",
+            "status": "paid",
+            "created_at": "2026-12-31T20:50:47Z",
+            "total_amount": "1567.31",
+            "customer": {
+              "id": 1992,
+              "name": "Harper Ellis",
+              "region": "East",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 207,
+                "sku": "SKU-21-07",
+                "product_name": "Pet Supplies Item 07",
+                "category": "Pet Supplies",
+                "quantity": 4,
+                "unit_price": "20.59",
+                "line_total": "82.36"
+              },
+              {
+                "product_id": 189,
+                "sku": "SKU-19-09",
+                "product_name": "Office Item 09",
+                "category": "Office",
+                "quantity": 3,
+                "unit_price": "284.01",
+                "line_total": "852.03"
+              },
+              {
+                "product_id": 179,
+                "sku": "SKU-18-09",
+                "product_name": "Mobile Item 09",
+                "category": "Mobile",
+                "quantity": 4,
+                "unit_price": "200.38",
+                "line_total": "801.52"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59990,
+                "amount": "1567.31",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T21:51:47Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49991,
+            "order_no": "ORD-049991",
+            "status": "paid",
+            "created_at": "2026-12-31T20:29:46Z",
+            "total_amount": "896.14",
+            "customer": {
+              "id": 1991,
+              "name": "Gray Ellis",
+              "region": "Central",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 174,
+                "sku": "SKU-18-04",
+                "product_name": "Mobile Item 04",
+                "category": "Mobile",
+                "quantity": 1,
+                "unit_price": "115.01",
+                "line_total": "115.01"
+              },
+              {
+                "product_id": 97,
+                "sku": "SKU-10-07",
+                "product_name": "Gaming Item 07",
+                "category": "Gaming",
+                "quantity": 3,
+                "unit_price": "93.99",
+                "line_total": "281.97"
+              },
+              {
+                "product_id": 169,
+                "sku": "SKU-17-09",
+                "product_name": "Lighting Item 09",
+                "category": "Lighting",
+                "quantity": 2,
+                "unit_price": "249.58",
+                "line_total": "499.16"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59989,
+                "amount": "896.14",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:50:46Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49990,
+            "order_no": "ORD-049990",
+            "status": "completed",
+            "created_at": "2026-12-31T20:08:44Z",
+            "total_amount": "1394.73",
+            "customer": {
+              "id": 1990,
+              "name": "Finley Ellis",
+              "region": "West",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 226,
+                "sku": "SKU-23-06",
+                "product_name": "Toys Item 06",
+                "category": "Toys",
+                "quantity": 4,
+                "unit_price": "253.91",
+                "line_total": "1015.64"
+              },
+              {
+                "product_id": 112,
+                "sku": "SKU-12-02",
+                "product_name": "Grocery Item 02",
+                "category": "Grocery",
+                "quantity": 3,
+                "unit_price": "134.11",
+                "line_total": "402.33"
+              },
+              {
+                "product_id": 79,
+                "sku": "SKU-08-09",
+                "product_name": "Fitness Item 09",
+                "category": "Fitness",
+                "quantity": 1,
+                "unit_price": "50.17",
+                "line_total": "50.17"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59987,
+                "amount": "557.89",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:23:44Z"
+              },
+              {
+                "id": 59988,
+                "amount": "836.84",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T21:23:44Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49989,
+            "order_no": "ORD-049989",
+            "status": "paid",
+            "created_at": "2026-12-31T19:47:43Z",
+            "total_amount": "538.76",
+            "customer": {
+              "id": 1989,
+              "name": "Ellis Ellis",
+              "region": "South",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 146,
+                "sku": "SKU-15-06",
+                "product_name": "Jewelry Item 06",
+                "category": "Jewelry",
+                "quantity": 2,
+                "unit_price": "31.79",
+                "line_total": "63.58"
+              },
+              {
+                "product_id": 218,
+                "sku": "SKU-22-08",
+                "product_name": "Shoes Item 08",
+                "category": "Shoes",
+                "quantity": 2,
+                "unit_price": "233.02",
+                "line_total": "466.04"
+              },
+              {
+                "product_id": 162,
+                "sku": "SKU-17-02",
+                "product_name": "Lighting Item 02",
+                "category": "Lighting",
+                "quantity": 3,
+                "unit_price": "19.30",
+                "line_total": "57.90"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59986,
+                "amount": "538.76",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:34:43Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49988,
+            "order_no": "ORD-049988",
+            "status": "paid",
+            "created_at": "2026-12-31T19:26:41Z",
+            "total_amount": "425.90",
+            "customer": {
+              "id": 1988,
+              "name": "Drew Ellis",
+              "region": "North",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 110,
+                "sku": "SKU-11-10",
+                "product_name": "Garden Item 10",
+                "category": "Garden",
+                "quantity": 2,
+                "unit_price": "66.60",
+                "line_total": "133.20"
+              },
+              {
+                "product_id": 210,
+                "sku": "SKU-21-10",
+                "product_name": "Pet Supplies Item 10",
+                "category": "Pet Supplies",
+                "quantity": 1,
+                "unit_price": "29.97",
+                "line_total": "29.97"
+              },
+              {
+                "product_id": 159,
+                "sku": "SKU-16-09",
+                "product_name": "Kitchen Item 09",
+                "category": "Kitchen",
+                "quantity": 3,
+                "unit_price": "99.65",
+                "line_total": "298.95"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59985,
+                "amount": "425.90",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:09:41Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49987,
+            "order_no": "ORD-049987",
+            "status": "paid",
+            "created_at": "2026-12-31T19:05:40Z",
+            "total_amount": "1280.98",
+            "customer": {
+              "id": 1987,
+              "name": "Casey Ellis",
+              "region": "East",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 91,
+                "sku": "SKU-10-01",
+                "product_name": "Gaming Item 01",
+                "category": "Gaming",
+                "quantity": 1,
+                "unit_price": "87.09",
+                "line_total": "87.09"
+              },
+              {
+                "product_id": 169,
+                "sku": "SKU-17-09",
+                "product_name": "Lighting Item 09",
+                "category": "Lighting",
+                "quantity": 2,
+                "unit_price": "249.58",
+                "line_total": "499.16"
+              },
+              {
+                "product_id": 223,
+                "sku": "SKU-23-03",
+                "product_name": "Toys Item 03",
+                "category": "Toys",
+                "quantity": 4,
+                "unit_price": "206.49",
+                "line_total": "825.96"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59984,
+                "amount": "1280.98",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T21:58:40Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49986,
+            "order_no": "ORD-049986",
+            "status": "paid",
+            "created_at": "2026-12-31T18:44:38Z",
+            "total_amount": "1459.55",
+            "customer": {
+              "id": 1986,
+              "name": "Blake Ellis",
+              "region": "Central",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 184,
+                "sku": "SKU-19-04",
+                "product_name": "Office Item 04",
+                "category": "Office",
+                "quantity": 2,
+                "unit_price": "178.59",
+                "line_total": "357.18"
+              },
+              {
+                "product_id": 55,
+                "sku": "SKU-06-05",
+                "product_name": "Cookware Item 05",
+                "category": "Cookware",
+                "quantity": 3,
+                "unit_price": "273.00",
+                "line_total": "819.00"
+              },
+              {
+                "product_id": 68,
+                "sku": "SKU-07-08",
+                "product_name": "Cycling Item 08",
+                "category": "Cycling",
+                "quantity": 2,
+                "unit_price": "220.00",
+                "line_total": "440.00"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59983,
+                "amount": "1459.55",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:55:38Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49985,
+            "order_no": "ORD-049985",
+            "status": "completed",
+            "created_at": "2026-12-31T18:23:37Z",
+            "total_amount": "605.24",
+            "customer": {
+              "id": 1985,
+              "name": "Avery Ellis",
+              "region": "West",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 140,
+                "sku": "SKU-14-10",
+                "product_name": "Home Decor Item 10",
+                "category": "Home Decor",
+                "quantity": 1,
+                "unit_price": "100.71",
+                "line_total": "100.71"
+              },
+              {
+                "product_id": 39,
+                "sku": "SKU-04-09",
+                "product_name": "Clothing Item 09",
+                "category": "Clothing",
+                "quantity": 1,
+                "unit_price": "196.94",
+                "line_total": "196.94"
+              },
+              {
+                "product_id": 63,
+                "sku": "SKU-07-03",
+                "product_name": "Cycling Item 03",
+                "category": "Cycling",
+                "quantity": 3,
+                "unit_price": "102.53",
+                "line_total": "307.59"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59981,
+                "amount": "242.10",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T18:45:37Z"
+              },
+              {
+                "id": 59982,
+                "amount": "363.14",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T19:45:37Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49984,
+            "order_no": "ORD-049984",
+            "status": "paid",
+            "created_at": "2026-12-31T18:02:36Z",
+            "total_amount": "1533.58",
+            "customer": {
+              "id": 1984,
+              "name": "Skyler Dalton",
+              "region": "South",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 61,
+                "sku": "SKU-07-01",
+                "product_name": "Cycling Item 01",
+                "category": "Cycling",
+                "quantity": 3,
+                "unit_price": "82.37",
+                "line_total": "247.11"
+              },
+              {
+                "product_id": 59,
+                "sku": "SKU-06-09",
+                "product_name": "Cookware Item 09",
+                "category": "Cookware",
+                "quantity": 4,
+                "unit_price": "166.75",
+                "line_total": "667.00"
+              },
+              {
+                "product_id": 223,
+                "sku": "SKU-23-03",
+                "product_name": "Toys Item 03",
+                "category": "Toys",
+                "quantity": 3,
+                "unit_price": "206.49",
+                "line_total": "619.47"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59980,
+                "amount": "1533.58",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T18:56:36Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11997,
+                "amount": "475.41",
+                "reason": "late_delivery",
+                "status": "completed",
+                "refunded_at": "2027-01-21T03:20:36Z"
+              }
+            ]
+          },
+          {
+            "id": 49983,
+            "order_no": "ORD-049983",
+            "status": "completed",
+            "created_at": "2026-12-31T17:41:34Z",
+            "total_amount": "828.88",
+            "customer": {
+              "id": 1983,
+              "name": "Frankie Dalton",
+              "region": "North",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 45,
+                "sku": "SKU-05-05",
+                "product_name": "Computers Item 05",
+                "category": "Computers",
+                "quantity": 3,
+                "unit_price": "177.38",
+                "line_total": "532.14"
+              },
+              {
+                "product_id": 238,
+                "sku": "SKU-24-08",
+                "product_name": "Watches Item 08",
+                "category": "Watches",
+                "quantity": 4,
+                "unit_price": "16.67",
+                "line_total": "66.68"
+              },
+              {
+                "product_id": 172,
+                "sku": "SKU-18-02",
+                "product_name": "Mobile Item 02",
+                "category": "Mobile",
+                "quantity": 3,
+                "unit_price": "91.23",
+                "line_total": "273.69"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59979,
+                "amount": "828.88",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:09:34Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49982,
+            "order_no": "ORD-049982",
+            "status": "paid",
+            "created_at": "2026-12-31T17:20:33Z",
+            "total_amount": "1401.92",
+            "customer": {
+              "id": 1982,
+              "name": "Emery Dalton",
+              "region": "East",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 133,
+                "sku": "SKU-14-03",
+                "product_name": "Home Decor Item 03",
+                "category": "Home Decor",
+                "quantity": 1,
+                "unit_price": "92.73",
+                "line_total": "92.73"
+              },
+              {
+                "product_id": 226,
+                "sku": "SKU-23-06",
+                "product_name": "Toys Item 06",
+                "category": "Toys",
+                "quantity": 3,
+                "unit_price": "253.91",
+                "line_total": "761.73"
+              },
+              {
+                "product_id": 105,
+                "sku": "SKU-11-05",
+                "product_name": "Garden Item 05",
+                "category": "Garden",
+                "quantity": 2,
+                "unit_price": "273.73",
+                "line_total": "547.46"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59978,
+                "amount": "1401.92",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T17:31:33Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49981,
+            "order_no": "ORD-049981",
+            "status": "paid",
+            "created_at": "2026-12-31T16:59:31Z",
+            "total_amount": "959.39",
+            "customer": {
+              "id": 1981,
+              "name": "Dakota Dalton",
+              "region": "Central",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 111,
+                "sku": "SKU-12-01",
+                "product_name": "Grocery Item 01",
+                "category": "Grocery",
+                "quantity": 1,
+                "unit_price": "63.47",
+                "line_total": "63.47"
+              },
+              {
+                "product_id": 225,
+                "sku": "SKU-23-05",
+                "product_name": "Toys Item 05",
+                "category": "Toys",
+                "quantity": 3,
+                "unit_price": "206.91",
+                "line_total": "620.73"
+              },
+              {
+                "product_id": 82,
+                "sku": "SKU-09-02",
+                "product_name": "Furniture Item 02",
+                "category": "Furniture",
+                "quantity": 4,
+                "unit_price": "67.55",
+                "line_total": "270.20"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59977,
+                "amount": "959.39",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T17:33:31Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49980,
+            "order_no": "ORD-049980",
+            "status": "paid",
+            "created_at": "2026-12-31T16:38:30Z",
+            "total_amount": "1939.05",
+            "customer": {
+              "id": 1980,
+              "name": "Cameron Dalton",
+              "region": "West",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 85,
+                "sku": "SKU-09-05",
+                "product_name": "Furniture Item 05",
+                "category": "Furniture",
+                "quantity": 3,
+                "unit_price": "120.49",
+                "line_total": "361.47"
+              },
+              {
+                "product_id": 58,
+                "sku": "SKU-06-08",
+                "product_name": "Cookware Item 08",
+                "category": "Cookware",
+                "quantity": 3,
+                "unit_price": "296.12",
+                "line_total": "888.36"
+              },
+              {
+                "product_id": 98,
+                "sku": "SKU-10-08",
+                "product_name": "Gaming Item 08",
+                "category": "Gaming",
+                "quantity": 3,
+                "unit_price": "229.74",
+                "line_total": "689.22"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59975,
+                "amount": "775.62",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T19:26:30Z"
+              },
+              {
+                "id": 59976,
+                "amount": "1163.43",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T20:26:30Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11996,
+                "amount": "329.64",
+                "reason": "damaged",
+                "status": "completed",
+                "refunded_at": "2027-01-05T12:50:30Z"
+              }
+            ]
+          },
+          {
+            "id": 49979,
+            "order_no": "ORD-049979",
+            "status": "paid",
+            "created_at": "2026-12-31T16:17:28Z",
+            "total_amount": "1869.48",
+            "customer": {
+              "id": 1979,
+              "name": "Aria Dalton",
+              "region": "South",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 125,
+                "sku": "SKU-13-05",
+                "product_name": "Health Item 05",
+                "category": "Health",
+                "quantity": 3,
+                "unit_price": "139.30",
+                "line_total": "417.90"
+              },
+              {
+                "product_id": 99,
+                "sku": "SKU-10-09",
+                "product_name": "Gaming Item 09",
+                "category": "Gaming",
+                "quantity": 4,
+                "unit_price": "292.72",
+                "line_total": "1170.88"
+              },
+              {
+                "product_id": 36,
+                "sku": "SKU-04-06",
+                "product_name": "Clothing Item 06",
+                "category": "Clothing",
+                "quantity": 1,
+                "unit_price": "270.71",
+                "line_total": "270.71"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59974,
+                "amount": "1869.48",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T17:20:28Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11995,
+                "amount": "504.76",
+                "reason": "late_delivery",
+                "status": "completed",
+                "refunded_at": "2027-01-13T16:16:28Z"
+              }
+            ]
+          },
+          {
+            "id": 49978,
+            "order_no": "ORD-049978",
+            "status": "completed",
+            "created_at": "2026-12-31T15:56:27Z",
+            "total_amount": "775.22",
+            "customer": {
+              "id": 1978,
+              "name": "Zane Dalton",
+              "region": "North",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 218,
+                "sku": "SKU-22-08",
+                "product_name": "Shoes Item 08",
+                "category": "Shoes",
+                "quantity": 2,
+                "unit_price": "233.02",
+                "line_total": "466.04"
+              },
+              {
+                "product_id": 130,
+                "sku": "SKU-13-10",
+                "product_name": "Health Item 10",
+                "category": "Health",
+                "quantity": 2,
+                "unit_price": "81.51",
+                "line_total": "163.02"
+              },
+              {
+                "product_id": 49,
+                "sku": "SKU-05-09",
+                "product_name": "Computers Item 09",
+                "category": "Computers",
+                "quantity": 2,
+                "unit_price": "73.08",
+                "line_total": "146.16"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59973,
+                "amount": "775.22",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T17:28:27Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 49977,
+            "order_no": "ORD-049977",
+            "status": "paid",
+            "created_at": "2026-12-31T15:35:25Z",
+            "total_amount": "938.84",
+            "customer": {
+              "id": 1977,
+              "name": "Yuki Dalton",
+              "region": "East",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 78,
+                "sku": "SKU-08-08",
+                "product_name": "Fitness Item 08",
+                "category": "Fitness",
+                "quantity": 3,
+                "unit_price": "177.97",
+                "line_total": "533.91"
+              },
+              {
+                "product_id": 71,
+                "sku": "SKU-08-01",
+                "product_name": "Fitness Item 01",
+                "category": "Fitness",
+                "quantity": 2,
+                "unit_price": "123.85",
+                "line_total": "247.70"
+              },
+              {
+                "product_id": 165,
+                "sku": "SKU-17-05",
+                "product_name": "Lighting Item 05",
+                "category": "Lighting",
+                "quantity": 1,
+                "unit_price": "157.23",
+                "line_total": "157.23"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59972,
+                "amount": "938.84",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T17:41:25Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 11994,
+                "amount": "234.71",
+                "reason": "late_delivery",
+                "status": "completed",
+                "refunded_at": "2027-01-18T22:07:25Z"
+              }
+            ]
+          },
+          {
+            "id": 49976,
+            "order_no": "ORD-049976",
+            "status": "paid",
+            "created_at": "2026-12-31T15:14:24Z",
+            "total_amount": "721.11",
+            "customer": {
+              "id": 1976,
+              "name": "Xander Dalton",
+              "region": "Central",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 28,
+                "sku": "SKU-03-08",
+                "product_name": "Cameras Item 08",
+                "category": "Cameras",
+                "quantity": 1,
+                "unit_price": "183.27",
+                "line_total": "183.27"
+              },
+              {
+                "product_id": 184,
+                "sku": "SKU-19-04",
+                "product_name": "Office Item 04",
+                "category": "Office",
+                "quantity": 3,
+                "unit_price": "178.59",
+                "line_total": "535.77"
+              },
+              {
+                "product_id": 103,
+                "sku": "SKU-11-03",
+                "product_name": "Garden Item 03",
+                "category": "Garden",
+                "quantity": 2,
+                "unit_price": "20.01",
+                "line_total": "40.02"
+              }
+            ],
+            "payments": [
+              {
+                "id": 59971,
+                "amount": "721.11",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-12-31T18:13:24Z"
+              }
+            ],
+            "refunds": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "orders_page200",
+      "method": "GET",
+      "path": "/api/orders/?page=200&page_size=25",
+      "status": 200,
+      "body_sha256": "01324fd574d3b45b6e5b22363f3415a8df4e45076c8ca1d491833e8003ce1bd3",
+      "body": {
+        "count": 50000,
+        "page": 200,
+        "page_size": 25,
+        "total_pages": 2000,
+        "results": [
+          {
+            "id": 45025,
+            "order_no": "ORD-045025",
+            "status": "completed",
+            "created_at": "2026-10-20T08:24:35Z",
+            "total_amount": "1833.17",
+            "customer": {
+              "id": 5025,
+              "name": "Avery Dalton",
+              "region": "West",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 137,
+                "sku": "SKU-14-07",
+                "product_name": "Home Decor Item 07",
+                "category": "Home Decor",
+                "quantity": 3,
+                "unit_price": "154.91",
+                "line_total": "464.73"
+              },
+              {
+                "product_id": 20,
+                "sku": "SKU-02-10",
+                "product_name": "Books Item 10",
+                "category": "Books",
+                "quantity": 3,
+                "unit_price": "261.64",
+                "line_total": "784.92"
+              },
+              {
+                "product_id": 240,
+                "sku": "SKU-24-10",
+                "product_name": "Watches Item 10",
+                "category": "Watches",
+                "quantity": 4,
+                "unit_price": "170.00",
+                "line_total": "680.00"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54029,
+                "amount": "733.27",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T11:13:35Z"
+              },
+              {
+                "id": 54030,
+                "amount": "1099.90",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T12:13:35Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 10829,
+                "amount": "421.63",
+                "reason": "customer_return",
+                "status": "completed",
+                "refunded_at": "2026-11-03T01:24:35Z"
+              }
+            ]
+          },
+          {
+            "id": 45024,
+            "order_no": "ORD-045024",
+            "status": "paid",
+            "created_at": "2026-10-20T08:03:33Z",
+            "total_amount": "749.70",
+            "customer": {
+              "id": 5024,
+              "name": "Skyler Chen",
+              "region": "South",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 72,
+                "sku": "SKU-08-02",
+                "product_name": "Fitness Item 02",
+                "category": "Fitness",
+                "quantity": 2,
+                "unit_price": "102.79",
+                "line_total": "205.58"
+              },
+              {
+                "product_id": 24,
+                "sku": "SKU-03-04",
+                "product_name": "Cameras Item 04",
+                "category": "Cameras",
+                "quantity": 3,
+                "unit_price": "178.76",
+                "line_total": "536.28"
+              },
+              {
+                "product_id": 230,
+                "sku": "SKU-23-10",
+                "product_name": "Toys Item 10",
+                "category": "Toys",
+                "quantity": 4,
+                "unit_price": "21.40",
+                "line_total": "85.60"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54028,
+                "amount": "749.70",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T10:05:33Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45023,
+            "order_no": "ORD-045023",
+            "status": "paid",
+            "created_at": "2026-10-20T07:42:32Z",
+            "total_amount": "1458.53",
+            "customer": {
+              "id": 5023,
+              "name": "Frankie Chen",
+              "region": "North",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 95,
+                "sku": "SKU-10-05",
+                "product_name": "Gaming Item 05",
+                "category": "Gaming",
+                "quantity": 4,
+                "unit_price": "115.36",
+                "line_total": "461.44"
+              },
+              {
+                "product_id": 226,
+                "sku": "SKU-23-06",
+                "product_name": "Toys Item 06",
+                "category": "Toys",
+                "quantity": 4,
+                "unit_price": "253.91",
+                "line_total": "1015.64"
+              },
+              {
+                "product_id": 25,
+                "sku": "SKU-03-05",
+                "product_name": "Cameras Item 05",
+                "category": "Cameras",
+                "quantity": 3,
+                "unit_price": "45.99",
+                "line_total": "137.97"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54027,
+                "amount": "1458.53",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T08:54:32Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45022,
+            "order_no": "ORD-045022",
+            "status": "paid",
+            "created_at": "2026-10-20T07:21:30Z",
+            "total_amount": "947.60",
+            "customer": {
+              "id": 5022,
+              "name": "Emery Chen",
+              "region": "East",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 100,
+                "sku": "SKU-10-10",
+                "product_name": "Gaming Item 10",
+                "category": "Gaming",
+                "quantity": 4,
+                "unit_price": "33.12",
+                "line_total": "132.48"
+              },
+              {
+                "product_id": 18,
+                "sku": "SKU-02-08",
+                "product_name": "Books Item 08",
+                "category": "Books",
+                "quantity": 4,
+                "unit_price": "150.90",
+                "line_total": "603.60"
+              },
+              {
+                "product_id": 107,
+                "sku": "SKU-11-07",
+                "product_name": "Garden Item 07",
+                "category": "Garden",
+                "quantity": 1,
+                "unit_price": "201.53",
+                "line_total": "201.53"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54026,
+                "amount": "947.60",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T09:39:30Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45021,
+            "order_no": "ORD-045021",
+            "status": "completed",
+            "created_at": "2026-10-20T07:00:29Z",
+            "total_amount": "359.16",
+            "customer": {
+              "id": 5021,
+              "name": "Dakota Chen",
+              "region": "Central",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 119,
+                "sku": "SKU-12-09",
+                "product_name": "Grocery Item 09",
+                "category": "Grocery",
+                "quantity": 1,
+                "unit_price": "84.48",
+                "line_total": "84.48"
+              },
+              {
+                "product_id": 231,
+                "sku": "SKU-24-01",
+                "product_name": "Watches Item 01",
+                "category": "Watches",
+                "quantity": 3,
+                "unit_price": "61.71",
+                "line_total": "185.13"
+              },
+              {
+                "product_id": 44,
+                "sku": "SKU-05-04",
+                "product_name": "Computers Item 04",
+                "category": "Computers",
+                "quantity": 3,
+                "unit_price": "29.85",
+                "line_total": "89.55"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54025,
+                "amount": "359.16",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T09:59:29Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45020,
+            "order_no": "ORD-045020",
+            "status": "paid",
+            "created_at": "2026-10-20T06:39:27Z",
+            "total_amount": "1309.11",
+            "customer": {
+              "id": 5020,
+              "name": "Cameron Chen",
+              "region": "West",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 39,
+                "sku": "SKU-04-09",
+                "product_name": "Clothing Item 09",
+                "category": "Clothing",
+                "quantity": 3,
+                "unit_price": "196.94",
+                "line_total": "590.82"
+              },
+              {
+                "product_id": 33,
+                "sku": "SKU-04-03",
+                "product_name": "Clothing Item 03",
+                "category": "Clothing",
+                "quantity": 2,
+                "unit_price": "228.51",
+                "line_total": "457.02"
+              },
+              {
+                "product_id": 91,
+                "sku": "SKU-10-01",
+                "product_name": "Gaming Item 01",
+                "category": "Gaming",
+                "quantity": 3,
+                "unit_price": "87.09",
+                "line_total": "261.27"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54023,
+                "amount": "523.64",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T09:09:27Z"
+              },
+              {
+                "id": 54024,
+                "amount": "785.47",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T10:09:27Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45019,
+            "order_no": "ORD-045019",
+            "status": "paid",
+            "created_at": "2026-10-20T06:18:26Z",
+            "total_amount": "874.00",
+            "customer": {
+              "id": 5019,
+              "name": "Aria Chen",
+              "region": "South",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 192,
+                "sku": "SKU-20-02",
+                "product_name": "Outdoors Item 02",
+                "category": "Outdoors",
+                "quantity": 2,
+                "unit_price": "67.31",
+                "line_total": "134.62"
+              },
+              {
+                "product_id": 89,
+                "sku": "SKU-09-09",
+                "product_name": "Furniture Item 09",
+                "category": "Furniture",
+                "quantity": 4,
+                "unit_price": "110.30",
+                "line_total": "441.20"
+              },
+              {
+                "product_id": 222,
+                "sku": "SKU-23-02",
+                "product_name": "Toys Item 02",
+                "category": "Toys",
+                "quantity": 1,
+                "unit_price": "298.18",
+                "line_total": "298.18"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54022,
+                "amount": "874.00",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T08:25:26Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45018,
+            "order_no": "ORD-045018",
+            "status": "paid",
+            "created_at": "2026-10-20T05:57:24Z",
+            "total_amount": "983.91",
+            "customer": {
+              "id": 5018,
+              "name": "Zane Chen",
+              "region": "North",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 84,
+                "sku": "SKU-09-04",
+                "product_name": "Furniture Item 04",
+                "category": "Furniture",
+                "quantity": 3,
+                "unit_price": "148.21",
+                "line_total": "444.63"
+              },
+              {
+                "product_id": 3,
+                "sku": "SKU-01-03",
+                "product_name": "Audio Item 03",
+                "category": "Audio",
+                "quantity": 3,
+                "unit_price": "161.86",
+                "line_total": "485.58"
+              },
+              {
+                "product_id": 130,
+                "sku": "SKU-13-10",
+                "product_name": "Health Item 10",
+                "category": "Health",
+                "quantity": 2,
+                "unit_price": "81.51",
+                "line_total": "163.02"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54021,
+                "amount": "983.91",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T06:14:24Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45017,
+            "order_no": "ORD-045017",
+            "status": "completed",
+            "created_at": "2026-10-20T05:36:23Z",
+            "total_amount": "2152.00",
+            "customer": {
+              "id": 5017,
+              "name": "Yuki Chen",
+              "region": "East",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 105,
+                "sku": "SKU-11-05",
+                "product_name": "Garden Item 05",
+                "category": "Garden",
+                "quantity": 4,
+                "unit_price": "273.73",
+                "line_total": "1094.92"
+              },
+              {
+                "product_id": 81,
+                "sku": "SKU-09-01",
+                "product_name": "Furniture Item 01",
+                "category": "Furniture",
+                "quantity": 3,
+                "unit_price": "213.48",
+                "line_total": "640.44"
+              },
+              {
+                "product_id": 209,
+                "sku": "SKU-21-09",
+                "product_name": "Pet Supplies Item 09",
+                "category": "Pet Supplies",
+                "quantity": 2,
+                "unit_price": "208.32",
+                "line_total": "416.64"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54020,
+                "amount": "2152.00",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T05:52:23Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45016,
+            "order_no": "ORD-045016",
+            "status": "paid",
+            "created_at": "2026-10-20T05:15:22Z",
+            "total_amount": "868.54",
+            "customer": {
+              "id": 5016,
+              "name": "Xander Chen",
+              "region": "Central",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 63,
+                "sku": "SKU-07-03",
+                "product_name": "Cycling Item 03",
+                "category": "Cycling",
+                "quantity": 2,
+                "unit_price": "102.53",
+                "line_total": "205.06"
+              },
+              {
+                "product_id": 79,
+                "sku": "SKU-08-09",
+                "product_name": "Fitness Item 09",
+                "category": "Fitness",
+                "quantity": 2,
+                "unit_price": "50.17",
+                "line_total": "100.34"
+              },
+              {
+                "product_id": 18,
+                "sku": "SKU-02-08",
+                "product_name": "Books Item 08",
+                "category": "Books",
+                "quantity": 4,
+                "unit_price": "150.90",
+                "line_total": "603.60"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54019,
+                "amount": "868.54",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T05:27:22Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45015,
+            "order_no": "ORD-045015",
+            "status": "paid",
+            "created_at": "2026-10-20T04:54:20Z",
+            "total_amount": "1006.13",
+            "customer": {
+              "id": 5015,
+              "name": "Wren Chen",
+              "region": "West",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 4,
+                "sku": "SKU-01-04",
+                "product_name": "Audio Item 04",
+                "category": "Audio",
+                "quantity": 4,
+                "unit_price": "122.70",
+                "line_total": "490.80"
+              },
+              {
+                "product_id": 113,
+                "sku": "SKU-12-03",
+                "product_name": "Grocery Item 03",
+                "category": "Grocery",
+                "quantity": 1,
+                "unit_price": "219.21",
+                "line_total": "219.21"
+              },
+              {
+                "product_id": 58,
+                "sku": "SKU-06-08",
+                "product_name": "Cookware Item 08",
+                "category": "Cookware",
+                "quantity": 1,
+                "unit_price": "296.12",
+                "line_total": "296.12"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54017,
+                "amount": "402.45",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T06:58:20Z"
+              },
+              {
+                "id": 54018,
+                "amount": "603.68",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T07:58:20Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45014,
+            "order_no": "ORD-045014",
+            "status": "paid",
+            "created_at": "2026-10-20T04:33:19Z",
+            "total_amount": "882.96",
+            "customer": {
+              "id": 5014,
+              "name": "Vale Chen",
+              "region": "South",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 9,
+                "sku": "SKU-01-09",
+                "product_name": "Audio Item 09",
+                "category": "Audio",
+                "quantity": 2,
+                "unit_price": "28.60",
+                "line_total": "57.20"
+              },
+              {
+                "product_id": 154,
+                "sku": "SKU-16-04",
+                "product_name": "Kitchen Item 04",
+                "category": "Kitchen",
+                "quantity": 1,
+                "unit_price": "298.72",
+                "line_total": "298.72"
+              },
+              {
+                "product_id": 193,
+                "sku": "SKU-20-03",
+                "product_name": "Outdoors Item 03",
+                "category": "Outdoors",
+                "quantity": 2,
+                "unit_price": "263.52",
+                "line_total": "527.04"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54016,
+                "amount": "882.96",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T06:29:19Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45013,
+            "order_no": "ORD-045013",
+            "status": "paid",
+            "created_at": "2026-10-20T04:12:17Z",
+            "total_amount": "1060.13",
+            "customer": {
+              "id": 5013,
+              "name": "Uma Chen",
+              "region": "North",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 188,
+                "sku": "SKU-19-08",
+                "product_name": "Office Item 08",
+                "category": "Office",
+                "quantity": 2,
+                "unit_price": "53.26",
+                "line_total": "106.52"
+              },
+              {
+                "product_id": 14,
+                "sku": "SKU-02-04",
+                "product_name": "Books Item 04",
+                "category": "Books",
+                "quantity": 3,
+                "unit_price": "37.70",
+                "line_total": "113.10"
+              },
+              {
+                "product_id": 7,
+                "sku": "SKU-01-07",
+                "product_name": "Audio Item 07",
+                "category": "Audio",
+                "quantity": 4,
+                "unit_price": "236.80",
+                "line_total": "947.20"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54015,
+                "amount": "1060.13",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T04:31:17Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45012,
+            "order_no": "ORD-045012",
+            "status": "paid",
+            "created_at": "2026-10-20T03:51:16Z",
+            "total_amount": "667.35",
+            "customer": {
+              "id": 5012,
+              "name": "Taylor Chen",
+              "region": "East",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 235,
+                "sku": "SKU-24-05",
+                "product_name": "Watches Item 05",
+                "category": "Watches",
+                "quantity": 1,
+                "unit_price": "217.22",
+                "line_total": "217.22"
+              },
+              {
+                "product_id": 110,
+                "sku": "SKU-11-10",
+                "product_name": "Garden Item 10",
+                "category": "Garden",
+                "quantity": 1,
+                "unit_price": "66.60",
+                "line_total": "66.60"
+              },
+              {
+                "product_id": 38,
+                "sku": "SKU-04-08",
+                "product_name": "Clothing Item 08",
+                "category": "Clothing",
+                "quantity": 4,
+                "unit_price": "114.42",
+                "line_total": "457.68"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54014,
+                "amount": "667.35",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T06:34:16Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45011,
+            "order_no": "ORD-045011",
+            "status": "completed",
+            "created_at": "2026-10-20T03:30:14Z",
+            "total_amount": "1274.18",
+            "customer": {
+              "id": 5011,
+              "name": "Sage Chen",
+              "region": "Central",
+              "segment": "Consumer"
+            },
+            "items": [
+              {
+                "product_id": 95,
+                "sku": "SKU-10-05",
+                "product_name": "Gaming Item 05",
+                "category": "Gaming",
+                "quantity": 4,
+                "unit_price": "115.36",
+                "line_total": "461.44"
+              },
+              {
+                "product_id": 23,
+                "sku": "SKU-03-03",
+                "product_name": "Cameras Item 03",
+                "category": "Cameras",
+                "quantity": 2,
+                "unit_price": "171.12",
+                "line_total": "342.24"
+              },
+              {
+                "product_id": 200,
+                "sku": "SKU-20-10",
+                "product_name": "Outdoors Item 10",
+                "category": "Outdoors",
+                "quantity": 2,
+                "unit_price": "268.78",
+                "line_total": "537.56"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54013,
+                "amount": "1274.18",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T04:28:14Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 10828,
+                "amount": "509.67",
+                "reason": "duplicate",
+                "status": "completed",
+                "refunded_at": "2026-11-03T03:23:14Z"
+              }
+            ]
+          },
+          {
+            "id": 45010,
+            "order_no": "ORD-045010",
+            "status": "paid",
+            "created_at": "2026-10-20T03:09:13Z",
+            "total_amount": "897.91",
+            "customer": {
+              "id": 5010,
+              "name": "Riley Chen",
+              "region": "West",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 168,
+                "sku": "SKU-17-08",
+                "product_name": "Lighting Item 08",
+                "category": "Lighting",
+                "quantity": 1,
+                "unit_price": "76.42",
+                "line_total": "76.42"
+              },
+              {
+                "product_id": 5,
+                "sku": "SKU-01-05",
+                "product_name": "Audio Item 05",
+                "category": "Audio",
+                "quantity": 3,
+                "unit_price": "246.15",
+                "line_total": "738.45"
+              },
+              {
+                "product_id": 147,
+                "sku": "SKU-15-07",
+                "product_name": "Jewelry Item 07",
+                "category": "Jewelry",
+                "quantity": 2,
+                "unit_price": "65.15",
+                "line_total": "130.30"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54011,
+                "amount": "359.16",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T03:20:13Z"
+              },
+              {
+                "id": 54012,
+                "amount": "538.75",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T04:20:13Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45009,
+            "order_no": "ORD-045009",
+            "status": "paid",
+            "created_at": "2026-10-20T02:48:12Z",
+            "total_amount": "1244.17",
+            "customer": {
+              "id": 5009,
+              "name": "Quinn Chen",
+              "region": "South",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 120,
+                "sku": "SKU-12-10",
+                "product_name": "Grocery Item 10",
+                "category": "Grocery",
+                "quantity": 1,
+                "unit_price": "296.61",
+                "line_total": "296.61"
+              },
+              {
+                "product_id": 43,
+                "sku": "SKU-05-03",
+                "product_name": "Computers Item 03",
+                "category": "Computers",
+                "quantity": 2,
+                "unit_price": "61.48",
+                "line_total": "122.96"
+              },
+              {
+                "product_id": 145,
+                "sku": "SKU-15-05",
+                "product_name": "Jewelry Item 05",
+                "category": "Jewelry",
+                "quantity": 4,
+                "unit_price": "206.15",
+                "line_total": "824.60"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54010,
+                "amount": "1244.17",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T05:48:12Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45008,
+            "order_no": "ORD-045008",
+            "status": "paid",
+            "created_at": "2026-10-20T02:27:10Z",
+            "total_amount": "652.73",
+            "customer": {
+              "id": 5008,
+              "name": "Parker Chen",
+              "region": "North",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 95,
+                "sku": "SKU-10-05",
+                "product_name": "Gaming Item 05",
+                "category": "Gaming",
+                "quantity": 3,
+                "unit_price": "115.36",
+                "line_total": "346.08"
+              },
+              {
+                "product_id": 108,
+                "sku": "SKU-11-08",
+                "product_name": "Garden Item 08",
+                "category": "Garden",
+                "quantity": 2,
+                "unit_price": "103.50",
+                "line_total": "207.00"
+              },
+              {
+                "product_id": 159,
+                "sku": "SKU-16-09",
+                "product_name": "Kitchen Item 09",
+                "category": "Kitchen",
+                "quantity": 1,
+                "unit_price": "99.65",
+                "line_total": "99.65"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54009,
+                "amount": "652.73",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T03:26:10Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45007,
+            "order_no": "ORD-045007",
+            "status": "paid",
+            "created_at": "2026-10-20T02:06:09Z",
+            "total_amount": "2589.81",
+            "customer": {
+              "id": 5007,
+              "name": "Oakley Chen",
+              "region": "East",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 239,
+                "sku": "SKU-24-09",
+                "product_name": "Watches Item 09",
+                "category": "Watches",
+                "quantity": 3,
+                "unit_price": "216.81",
+                "line_total": "650.43"
+              },
+              {
+                "product_id": 47,
+                "sku": "SKU-05-07",
+                "product_name": "Computers Item 07",
+                "category": "Computers",
+                "quantity": 3,
+                "unit_price": "291.85",
+                "line_total": "875.55"
+              },
+              {
+                "product_id": 154,
+                "sku": "SKU-16-04",
+                "product_name": "Kitchen Item 04",
+                "category": "Kitchen",
+                "quantity": 4,
+                "unit_price": "298.72",
+                "line_total": "1194.88"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54008,
+                "amount": "2589.81",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T04:46:09Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45006,
+            "order_no": "ORD-045006",
+            "status": "refunded",
+            "created_at": "2026-10-20T01:45:07Z",
+            "total_amount": "1719.74",
+            "customer": {
+              "id": 5006,
+              "name": "Noor Chen",
+              "region": "Central",
+              "segment": "SMB"
+            },
+            "items": [
+              {
+                "product_id": 150,
+                "sku": "SKU-15-10",
+                "product_name": "Jewelry Item 10",
+                "category": "Jewelry",
+                "quantity": 4,
+                "unit_price": "223.26",
+                "line_total": "893.04"
+              },
+              {
+                "product_id": 211,
+                "sku": "SKU-22-01",
+                "product_name": "Shoes Item 01",
+                "category": "Shoes",
+                "quantity": 1,
+                "unit_price": "242.73",
+                "line_total": "242.73"
+              },
+              {
+                "product_id": 153,
+                "sku": "SKU-16-03",
+                "product_name": "Kitchen Item 03",
+                "category": "Kitchen",
+                "quantity": 2,
+                "unit_price": "289.49",
+                "line_total": "578.98"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54007,
+                "amount": "1719.74",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T04:45:07Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45005,
+            "order_no": "ORD-045005",
+            "status": "completed",
+            "created_at": "2026-10-20T01:24:06Z",
+            "total_amount": "700.16",
+            "customer": {
+              "id": 5005,
+              "name": "Marlow Chen",
+              "region": "West",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 203,
+                "sku": "SKU-21-03",
+                "product_name": "Pet Supplies Item 03",
+                "category": "Pet Supplies",
+                "quantity": 3,
+                "unit_price": "86.40",
+                "line_total": "259.20"
+              },
+              {
+                "product_id": 16,
+                "sku": "SKU-02-06",
+                "product_name": "Books Item 06",
+                "category": "Books",
+                "quantity": 1,
+                "unit_price": "172.60",
+                "line_total": "172.60"
+              },
+              {
+                "product_id": 182,
+                "sku": "SKU-19-02",
+                "product_name": "Office Item 02",
+                "category": "Office",
+                "quantity": 2,
+                "unit_price": "134.18",
+                "line_total": "268.36"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54005,
+                "amount": "280.06",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T02:18:06Z"
+              },
+              {
+                "id": 54006,
+                "amount": "420.10",
+                "method": "card",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T03:18:06Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45004,
+            "order_no": "ORD-045004",
+            "status": "paid",
+            "created_at": "2026-10-20T01:03:04Z",
+            "total_amount": "944.27",
+            "customer": {
+              "id": 5004,
+              "name": "Logan Chen",
+              "region": "South",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 39,
+                "sku": "SKU-04-09",
+                "product_name": "Clothing Item 09",
+                "category": "Clothing",
+                "quantity": 1,
+                "unit_price": "196.94",
+                "line_total": "196.94"
+              },
+              {
+                "product_id": 201,
+                "sku": "SKU-21-01",
+                "product_name": "Pet Supplies Item 01",
+                "category": "Pet Supplies",
+                "quantity": 1,
+                "unit_price": "35.94",
+                "line_total": "35.94"
+              },
+              {
+                "product_id": 21,
+                "sku": "SKU-03-01",
+                "product_name": "Cameras Item 01",
+                "category": "Cameras",
+                "quantity": 4,
+                "unit_price": "202.69",
+                "line_total": "810.76"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54004,
+                "amount": "944.27",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T01:11:04Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 10827,
+                "amount": "415.48",
+                "reason": "damaged",
+                "status": "completed",
+                "refunded_at": "2026-10-21T03:34:04Z"
+              }
+            ]
+          },
+          {
+            "id": 45003,
+            "order_no": "ORD-045003",
+            "status": "paid",
+            "created_at": "2026-10-20T00:42:03Z",
+            "total_amount": "790.70",
+            "customer": {
+              "id": 5003,
+              "name": "Kai Chen",
+              "region": "North",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 124,
+                "sku": "SKU-13-04",
+                "product_name": "Health Item 04",
+                "category": "Health",
+                "quantity": 4,
+                "unit_price": "13.42",
+                "line_total": "53.68"
+              },
+              {
+                "product_id": 164,
+                "sku": "SKU-17-04",
+                "product_name": "Lighting Item 04",
+                "category": "Lighting",
+                "quantity": 1,
+                "unit_price": "248.32",
+                "line_total": "248.32"
+              },
+              {
+                "product_id": 86,
+                "sku": "SKU-09-06",
+                "product_name": "Furniture Item 06",
+                "category": "Furniture",
+                "quantity": 2,
+                "unit_price": "288.28",
+                "line_total": "576.56"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54003,
+                "amount": "790.70",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T02:06:03Z"
+              }
+            ],
+            "refunds": [
+              {
+                "id": 10826,
+                "amount": "363.72",
+                "reason": "customer_return",
+                "status": "completed",
+                "refunded_at": "2026-10-26T10:16:03Z"
+              }
+            ]
+          },
+          {
+            "id": 45002,
+            "order_no": "ORD-045002",
+            "status": "paid",
+            "created_at": "2026-10-20T00:21:01Z",
+            "total_amount": "509.79",
+            "customer": {
+              "id": 5002,
+              "name": "Jordan Chen",
+              "region": "East",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 121,
+                "sku": "SKU-13-01",
+                "product_name": "Health Item 01",
+                "category": "Health",
+                "quantity": 3,
+                "unit_price": "50.43",
+                "line_total": "151.29"
+              },
+              {
+                "product_id": 214,
+                "sku": "SKU-22-04",
+                "product_name": "Shoes Item 04",
+                "category": "Shoes",
+                "quantity": 1,
+                "unit_price": "62.28",
+                "line_total": "62.28"
+              },
+              {
+                "product_id": 83,
+                "sku": "SKU-09-03",
+                "product_name": "Furniture Item 03",
+                "category": "Furniture",
+                "quantity": 1,
+                "unit_price": "291.23",
+                "line_total": "291.23"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54002,
+                "amount": "509.79",
+                "method": "wallet",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T02:52:01Z"
+              }
+            ],
+            "refunds": []
+          },
+          {
+            "id": 45001,
+            "order_no": "ORD-045001",
+            "status": "paid",
+            "created_at": "2026-10-20T00:00:00Z",
+            "total_amount": "249.52",
+            "customer": {
+              "id": 5001,
+              "name": "Indigo Chen",
+              "region": "Central",
+              "segment": "Enterprise"
+            },
+            "items": [
+              {
+                "product_id": 2,
+                "sku": "SKU-01-02",
+                "product_name": "Audio Item 02",
+                "category": "Audio",
+                "quantity": 2,
+                "unit_price": "36.00",
+                "line_total": "72.00"
+              },
+              {
+                "product_id": 92,
+                "sku": "SKU-10-02",
+                "product_name": "Gaming Item 02",
+                "category": "Gaming",
+                "quantity": 2,
+                "unit_price": "40.09",
+                "line_total": "80.18"
+              },
+              {
+                "product_id": 102,
+                "sku": "SKU-11-02",
+                "product_name": "Garden Item 02",
+                "category": "Garden",
+                "quantity": 3,
+                "unit_price": "33.32",
+                "line_total": "99.96"
+              }
+            ],
+            "payments": [
+              {
+                "id": 54001,
+                "amount": "249.52",
+                "method": "bank_transfer",
+                "status": "succeeded",
+                "paid_at": "2026-10-20T01:41:00Z"
+              }
+            ],
+            "refunds": []
+          }
+        ]
+      }
+    }
+  ]
+}
